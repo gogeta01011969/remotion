@@ -876,16 +876,35 @@
       "metric": "length",
       "scopeKey": "topic-3da258c3c5cf1589",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Kitchen shears",
+        "Spatula (metal)",
+        "Chef’s knife",
+        "Cutting board",
+        "Rolling pin",
+        "Kitchen countertop"
+      ],
       "whyInteresting": "Viewers instantly recognize the size differences between common items like a spatula, rolling pin, chef’s knife, cutting board, kitchen shears, and a standard kitchen countertop, creating a quick visual ladder that feels both familiar and surprising.",
       "family": "everyday-objects",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-11-28T20:30:01.438Z",
-      "updatedAt": "2026-11-28T20:30:01.438Z"
+      "updatedAt": "2026-11-28T20:32:32.183Z",
+      "videoSha256": "8e91a56bde663f7710c8da0b8bacd05eb33665ffe10dc36fe79a6bde4afab97f",
+      "artifactName": "short-short-2026-11-28-3da258c3c5cf",
+      "artifactId": "15280350110",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "8097fe52-3263-4fe0-bea2-64986cd6f293",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "8e91a56bde663f7710c8da0b8bacd05eb33665ffe10dc36fe79a6bde4afab97f",
+        "metadataSha256": "b01e8bc8128777d19d71fddb268e652f369399bd764b229659c36fb7e6467a6e",
+        "requestedAt": "2026-11-28T20:32:33.085Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
