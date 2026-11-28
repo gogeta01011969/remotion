@@ -869,18 +869,24 @@
         "url": "https://www.youtube.com/shorts/t7P9zAu0pSU",
         "uploadedAt": "2026-11-28T10:50:38.629Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-11-28-3da258c3c5cf",
       "topic": "Everyday kitchen tools measured by length",
       "metric": "length",
       "scopeKey": "topic-3da258c3c5cf1589",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Viewers instantly recognize the size differences between common items like a spatula, rolling pin, chef’s knife, cutting board, kitchen shears, and a standard kitchen countertop, creating a quick visual ladder that feels both familiar and surprising.",
       "family": "everyday-objects",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-11-28T20:30:01.438Z",
+      "updatedAt": "2026-11-28T20:30:01.438Z"
     }
-  ]
+  ],
+  "queue": []
 }
