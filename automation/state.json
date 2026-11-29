@@ -908,7 +908,35 @@
         "url": "https://www.youtube.com/shorts/NsXNDlCjAhQ",
         "uploadedAt": "2026-11-28T20:32:37.796Z"
       }
+    },
+    {
+      "id": "short-2026-11-29-18953e0fdd60",
+      "topic": "Popular sports balls by diameter",
+      "metric": "diameter",
+      "scopeKey": "topic-18953e0fdd6034e7",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "A quick visual lineup of a basketball, soccer ball, tennis ball, golf ball, baseball, volleyball, rugby ball, and a bowling ball highlights the surprising range of sizes within everyday sports equipment that most people handle regularly.",
+      "family": "sports-equipment",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-11-29T15:47:53.682Z",
+      "updatedAt": "2026-11-29T15:47:53.682Z"
     }
   ],
-  "queue": []
+  "queue": [
+    {
+      "topic": "Common household furniture by height",
+      "metric": "height",
+      "scopeKey": "topic-42a5f1ddfe0c6a68",
+      "entityKeys": [],
+      "whyInteresting": "Viewers instantly recognize the size differences between a sofa, a dining table, a bookshelf, a wardrobe, a bunk bed, a kitchen island, a recliner, and a standard office desk, making the visual scale comparison both relatable and surprising.",
+      "family": "everyday-objects",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    }
+  ]
 }
