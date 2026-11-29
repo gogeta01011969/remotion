@@ -915,16 +915,35 @@
       "metric": "diameter",
       "scopeKey": "topic-18953e0fdd6034e7",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Tennis ball",
+        "Baseball",
+        "Rugby ball (width)",
+        "Volleyball",
+        "Soccer ball (football)",
+        "Basketball"
+      ],
       "whyInteresting": "A quick visual lineup of a basketball, soccer ball, tennis ball, golf ball, baseball, volleyball, rugby ball, and a bowling ball highlights the surprising range of sizes within everyday sports equipment that most people handle regularly.",
       "family": "sports-equipment",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-11-29T15:47:53.682Z",
-      "updatedAt": "2026-11-29T15:47:53.682Z"
+      "updatedAt": "2026-11-29T15:50:07.146Z",
+      "videoSha256": "c5217d294898d435baaeac3d29351b2e40ba263d22825f600c7690a9b092f7f2",
+      "artifactName": "short-short-2026-11-29-18953e0fdd60",
+      "artifactId": "15317478943",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "84c4dbc8-a752-48f2-a30f-67ba71a243a8",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "c5217d294898d435baaeac3d29351b2e40ba263d22825f600c7690a9b092f7f2",
+        "metadataSha256": "77713a5658a07c751bdf48ccceba63d04e6c04dab2214ad4a223d3b41e01074b",
+        "requestedAt": "2026-11-29T15:50:07.952Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
