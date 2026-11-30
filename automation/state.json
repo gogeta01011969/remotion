@@ -947,18 +947,24 @@
         "url": "https://www.youtube.com/shorts/oa9vvBYTG1k",
         "uploadedAt": "2026-11-29T15:50:11.692Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-11-30-42a5f1ddfe0c",
       "topic": "Common household furniture by height",
       "metric": "height",
       "scopeKey": "topic-42a5f1ddfe0c6a68",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Viewers instantly recognize the size differences between a sofa, a dining table, a bookshelf, a wardrobe, a bunk bed, a kitchen island, a recliner, and a standard office desk, making the visual scale comparison both relatable and surprising.",
       "family": "everyday-objects",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-11-30T11:57:56.387Z",
+      "updatedAt": "2026-11-30T11:57:56.387Z"
     }
-  ]
+  ],
+  "queue": []
 }
