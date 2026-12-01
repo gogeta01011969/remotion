@@ -988,6 +988,23 @@
         "url": "https://www.youtube.com/shorts/gj_0yAxeLuw",
         "uploadedAt": "2026-12-01T04:53:03.511Z"
       }
+    },
+    {
+      "id": "short-2026-12-01-1286a5710c97",
+      "topic": "Everyday storage containers by volume",
+      "metric": "volume",
+      "scopeKey": "topic-1286a5710c9734de",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Shows how much space common household items like refrigerators, moving boxes, bathtubs, and garden sheds occupy, letting viewers instantly grasp the scale of everyday storage compared to each other.",
+      "family": "storage-capacity",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-01T17:58:44.679Z",
+      "updatedAt": "2026-12-01T17:58:44.679Z"
     }
   ],
   "queue": []
