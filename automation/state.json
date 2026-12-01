@@ -995,16 +995,37 @@
       "metric": "volume",
       "scopeKey": "topic-1286a5710c9734de",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Standard coffee mug",
+        "Plastic kitchen storage bin",
+        "Backpack (daypack)",
+        "Moving box (medium)",
+        "Standard bathtub",
+        "Refrigerator (top‑freezer)",
+        "Car trunk (compact sedan)",
+        "Garden shed (small)"
+      ],
       "whyInteresting": "Shows how much space common household items like refrigerators, moving boxes, bathtubs, and garden sheds occupy, letting viewers instantly grasp the scale of everyday storage compared to each other.",
       "family": "storage-capacity",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-01T17:58:44.679Z",
-      "updatedAt": "2026-12-01T17:58:44.679Z"
+      "updatedAt": "2026-12-01T17:59:42.588Z",
+      "videoSha256": "c372010bcf857e2633bb71c1414c6e84bfb38154abbe1e8f5f40d7c3efdee905",
+      "artifactName": "short-short-2026-12-01-1286a5710c97",
+      "artifactId": "15518373827",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "927efee1-9629-4d02-8a86-e87b0d084c5c",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "c372010bcf857e2633bb71c1414c6e84bfb38154abbe1e8f5f40d7c3efdee905",
+        "metadataSha256": "4e22a4aff67e753447f95008b58d1aca435aa2e5841fcfc0a9dc8161da487cf5",
+        "requestedAt": "2026-12-01T17:59:43.274Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
