@@ -1029,7 +1029,35 @@
         "url": "https://www.youtube.com/shorts/bD-TeFrJ6Bc",
         "uploadedAt": "2026-12-01T17:59:47.155Z"
       }
+    },
+    {
+      "id": "short-2026-12-03-dfe0d7aed4f5",
+      "topic": "World's largest land animals compared by height",
+      "metric": "height",
+      "scopeKey": "topic-dfe0d7aed4f51794",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Seeing the sheer scale of giraffes, elephants, rhinos, and even extinct giants like the woolly mammoth side‑by‑side makes size intuitive for viewers and sparks curiosity about how nature stacks up against human landmarks.",
+      "family": "land-animals",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-03T04:06:21.929Z",
+      "updatedAt": "2026-12-03T04:06:21.929Z"
     }
   ],
-  "queue": []
+  "queue": [
+    {
+      "topic": "Common household appliances by power consumption",
+      "metric": "power",
+      "scopeKey": "topic-d08b08315a9cb992",
+      "entityKeys": [],
+      "whyInteresting": "Most people never realize how much electricity everyday gadgets draw. A quick visual of a toaster, microwave, coffee maker, and air‑conditioner highlights surprising energy hogs and encourages smarter usage.",
+      "family": "power-comparisons",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    }
+  ]
 }
