@@ -1036,16 +1036,34 @@
       "metric": "height",
       "scopeKey": "topic-dfe0d7aed4f51794",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "White Rhino",
+        "Human (Tallest recorded)",
+        "African Elephant",
+        "Woolly Mammoth",
+        "Giraffe"
+      ],
       "whyInteresting": "Seeing the sheer scale of giraffes, elephants, rhinos, and even extinct giants like the woolly mammoth side‑by‑side makes size intuitive for viewers and sparks curiosity about how nature stacks up against human landmarks.",
       "family": "land-animals",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-03T04:06:21.929Z",
-      "updatedAt": "2026-12-03T04:06:21.929Z"
+      "updatedAt": "2026-12-03T04:08:18.506Z",
+      "videoSha256": "51c98b1fc967805c923321f485dfb9f000d439a7c9a479a33a69ec76a2172744",
+      "artifactName": "short-short-2026-12-03-dfe0d7aed4f5",
+      "artifactId": "15685300029",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "18e1efa6-4492-4395-b017-f0f230a37c93",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "51c98b1fc967805c923321f485dfb9f000d439a7c9a479a33a69ec76a2172744",
+        "metadataSha256": "5adf14b913aa1634f9764606b79324c128be61c028fc1d12ccfa510a2453b325",
+        "requestedAt": "2026-12-03T04:08:19.148Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
