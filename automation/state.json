@@ -1067,18 +1067,24 @@
         "url": "https://www.youtube.com/shorts/-WZliufeoEs",
         "uploadedAt": "2026-12-03T04:08:22.438Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-04-d08b08315a9c",
       "topic": "Common household appliances by power consumption",
       "metric": "power",
       "scopeKey": "topic-d08b08315a9cb992",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Most people never realize how much electricity everyday gadgets draw. A quick visual of a toaster, microwave, coffee maker, and air‑conditioner highlights surprising energy hogs and encourages smarter usage.",
       "family": "power-comparisons",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-04T04:42:07.817Z",
+      "updatedAt": "2026-12-04T04:42:07.817Z"
     }
-  ]
+  ],
+  "queue": []
 }
