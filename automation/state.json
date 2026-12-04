@@ -1119,16 +1119,38 @@
       "metric": "height",
       "scopeKey": "topic-f2a88d7b00645f2f",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Basketball hoop (rim height)",
+        "Two‑story house",
+        "Telephone pole",
+        "City bus",
+        "Mountain ash (Eucalyptus regnans)",
+        "Statue of Liberty (torch to ground)",
+        "Giant sequoia (Sequoiadendron giganteum)",
+        "Coast redwood (Sequoia sempervirens)",
+        "Eiffel Tower (top to ground)"
+      ],
       "whyInteresting": "Seeing the staggering height of giant redwoods and sequoias side‑by‑side with items like a two‑story house, a city bus, or a basketball hoop instantly conveys their massive scale and makes the abstract numbers relatable for a broad audience.",
       "family": "trees-plants",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-04T14:04:38.683Z",
-      "updatedAt": "2026-12-04T14:04:38.683Z"
+      "updatedAt": "2026-12-04T14:10:32.274Z",
+      "videoSha256": "3c459063cafba1436eb665cccdb2994f03ba6e6b7e2eaf9c7e2ebeb1eb80ed24",
+      "artifactName": "short-short-2026-12-04-f2a88d7b0064",
+      "artifactId": "15849747822",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "2671f9b2-4c2f-4c7a-8282-a32860548c98",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "3c459063cafba1436eb665cccdb2994f03ba6e6b7e2eaf9c7e2ebeb1eb80ed24",
+        "metadataSha256": "1187aa1644d57eea01964025ff5fa53c16de07712c2885ae6439690fbafe2048",
+        "requestedAt": "2026-12-04T14:10:32.985Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
