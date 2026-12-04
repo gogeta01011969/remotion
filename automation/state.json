@@ -1112,6 +1112,23 @@
         "url": "https://www.youtube.com/shorts/aLqA-uby_Wo",
         "uploadedAt": "2026-12-04T04:45:26.204Z"
       }
+    },
+    {
+      "id": "short-2026-12-04-f2a88d7b0064",
+      "topic": "How tall are the world’s tallest trees compared to familiar everyday objects",
+      "metric": "height",
+      "scopeKey": "topic-f2a88d7b00645f2f",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Seeing the staggering height of giant redwoods and sequoias side‑by‑side with items like a two‑story house, a city bus, or a basketball hoop instantly conveys their massive scale and makes the abstract numbers relatable for a broad audience.",
+      "family": "trees-plants",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-04T14:04:38.683Z",
+      "updatedAt": "2026-12-04T14:04:38.683Z"
     }
   ],
   "queue": []
