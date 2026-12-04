@@ -1074,16 +1074,41 @@
       "metric": "power",
       "scopeKey": "topic-d08b08315a9cb992",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "LED night‑light",
+        "Electric toothbrush",
+        "Phone charger (5 V)",
+        "LED desk lamp",
+        "Standard incandescent bulb (60 W)",
+        "Coffee maker (drip)",
+        "Microwave oven",
+        "Toaster",
+        "Hair dryer",
+        "Air conditioner (window unit)",
+        "Electric kettle",
+        "Clothes dryer"
+      ],
       "whyInteresting": "Most people never realize how much electricity everyday gadgets draw. A quick visual of a toaster, microwave, coffee maker, and air‑conditioner highlights surprising energy hogs and encourages smarter usage.",
       "family": "power-comparisons",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-04T04:42:07.817Z",
-      "updatedAt": "2026-12-04T04:42:07.817Z"
+      "updatedAt": "2026-12-04T04:45:22.226Z",
+      "videoSha256": "b4e3bedd9678d6eeeb3271ff5defff72ecb9cf18b214987b4d6c041fe9e12ffc",
+      "artifactName": "short-short-2026-12-04-d08b08315a9c",
+      "artifactId": "15809558524",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "b7338663-e4c0-4d51-8b5a-2d915967f183",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "b4e3bedd9678d6eeeb3271ff5defff72ecb9cf18b214987b4d6c041fe9e12ffc",
+        "metadataSha256": "6c9930ddd1edef9f94bcca10edde1a86ccd07b2365e19267fdda46b8164d58bc",
+        "requestedAt": "2026-12-04T04:45:22.876Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
