@@ -1154,6 +1154,23 @@
         "url": "https://www.youtube.com/shorts/YGBLcJ9t0UI",
         "uploadedAt": "2026-12-04T14:10:36.891Z"
       }
+    },
+    {
+      "id": "short-2026-12-05-ec9bd9620c93",
+      "topic": "How wide are the world’s biggest airplanes compared to common objects",
+      "metric": "width",
+      "scopeKey": "topic-ec9bd9620c939fa6",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Wing‑tip spans of the largest commercial and military aircraft dwarf everyday items, making the size difference instantly visual and surprising for viewers who only see planes from the side.",
+      "family": "cross-category",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-05T11:05:31.094Z",
+      "updatedAt": "2026-12-05T11:05:31.094Z"
     }
   ],
   "queue": []
