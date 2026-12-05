@@ -1161,16 +1161,38 @@
       "metric": "width",
       "scopeKey": "topic-ec9bd9620c939fa6",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Standard door opening",
+        "Standard shipping container (20‑ft)",
+        "Typical school bus",
+        "Standard highway lane",
+        "Two‑lane road bridge",
+        "Full‑size basketball court",
+        "Olympic swimming pool (width)",
+        "Hughes H‑4 Hercules (Spruce Goose)",
+        "Antonov An‑225 Mriya"
+      ],
       "whyInteresting": "Wing‑tip spans of the largest commercial and military aircraft dwarf everyday items, making the size difference instantly visual and surprising for viewers who only see planes from the side.",
       "family": "cross-category",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-05T11:05:31.094Z",
-      "updatedAt": "2026-12-05T11:05:31.094Z"
+      "updatedAt": "2026-12-05T11:08:55.642Z",
+      "videoSha256": "a3bdbf09b7476adbac4bb3c56124a0c25acba298545fae7e25f3f59a535b3d6d",
+      "artifactName": "short-short-2026-12-05-ec9bd9620c93",
+      "artifactId": "15930025848",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "d421f6d5-7a6f-4fb9-adad-d95e8292e90c",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "a3bdbf09b7476adbac4bb3c56124a0c25acba298545fae7e25f3f59a535b3d6d",
+        "metadataSha256": "c544b3bcb105a3ebbae2dcc03df4ef5b01d56e9ac3eecb903959d372468ef9de",
+        "requestedAt": "2026-12-05T11:08:56.254Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
