@@ -1196,6 +1196,23 @@
         "url": "https://www.youtube.com/shorts/NNBzqaMiO30",
         "uploadedAt": "2026-12-05T11:08:59.876Z"
       }
+    },
+    {
+      "id": "short-2026-12-05-8ce2cc1a2bcb",
+      "topic": "World's tallest trees compared to everyday structures",
+      "metric": "height",
+      "scopeKey": "topic-8ce2cc1a2bcb6e6b",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Seeing how the giants of the forest stack up against familiar objects like a two‑story house, a city bus, or a telephone pole instantly conveys their enormity for viewers who have never seen a redwood in person.",
+      "family": "trees-plants",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-05T20:49:46.184Z",
+      "updatedAt": "2026-12-05T20:49:46.184Z"
     }
   ],
   "queue": []
