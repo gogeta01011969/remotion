@@ -1239,7 +1239,45 @@
         "url": "https://www.youtube.com/shorts/oNgxnlW4gu8",
         "uploadedAt": "2026-12-05T20:53:37.173Z"
       }
+    },
+    {
+      "id": "short-2026-12-06-f1ac3779fe38",
+      "topic": "How tall are the world’s most iconic skyscrapers compared to everyday vertical landmarks",
+      "metric": "height",
+      "scopeKey": "topic-f1ac3779fe3847aa",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Viewers instantly grasp the scale when a familiar object like a two‑story house or a telephone pole is placed beside the soaring heights of the Burj Khalifa, Shanghai Tower, and the Empire State Building, creating a dramatic visual contrast that highlights human engineering feats.",
+      "family": "landmarks",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-06T15:55:06.783Z",
+      "updatedAt": "2026-12-06T15:55:06.783Z"
     }
   ],
-  "queue": []
+  "queue": [
+    {
+      "topic": "How long are the world’s longest suspension bridges compared to common travel distances",
+      "metric": "length",
+      "scopeKey": "topic-0f3479b82b54bd8a",
+      "entityKeys": [],
+      "whyInteresting": "By juxtaposing the span of the Akashi Kaikyō, the Great Belt, and the Verrazzano‑Narrows bridges with everyday journeys such as a city commute, a marathon, or a typical bike ride, the short visual instantly conveys just how massive these structures are in a relatable way.",
+      "family": "infrastructure",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    },
+    {
+      "topic": "How fast the world’s fastest commercial trains are versus everyday transport modes",
+      "metric": "speed",
+      "scopeKey": "topic-727e9eda89312918",
+      "entityKeys": [],
+      "whyInteresting": "A silent side‑by‑side animation comparing the top speeds of Japan’s Shinkansen, France’s TGV, and China’s Fuxing against a city bus, a commuter bike, and a typical car lets viewers instantly see the speed gap, making high‑speed rail feel both impressive and accessible.",
+      "family": "speed-comparisons",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    }
+  ]
 }
