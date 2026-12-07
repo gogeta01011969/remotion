@@ -1280,19 +1280,26 @@
         "url": "https://www.youtube.com/shorts/BD5e2gzyeR8",
         "uploadedAt": "2026-12-06T15:58:57.210Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-07-0f3479b82b54",
       "topic": "How long are the world’s longest suspension bridges compared to common travel distances",
       "metric": "length",
       "scopeKey": "topic-0f3479b82b54bd8a",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "By juxtaposing the span of the Akashi Kaikyō, the Great Belt, and the Verrazzano‑Narrows bridges with everyday journeys such as a city commute, a marathon, or a typical bike ride, the short visual instantly conveys just how massive these structures are in a relatable way.",
       "family": "infrastructure",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
-    },
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-07T11:51:24.889Z",
+      "updatedAt": "2026-12-07T11:51:24.889Z"
+    }
+  ],
+  "queue": [
     {
       "topic": "How fast the world’s fastest commercial trains are versus everyday transport modes",
       "metric": "speed",
