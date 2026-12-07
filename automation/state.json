@@ -1287,16 +1287,37 @@
       "metric": "length",
       "scopeKey": "topic-0f3479b82b54bd8a",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Crossing a small river via footbridge",
+        "Length of a city block (NYC)",
+        "Typical city commute (car)",
+        "Verrazzano‑Narrows Bridge (USA)",
+        "Great Belt Bridge (Denmark)",
+        "Akashi Kaikyō Bridge (Japan)",
+        "Average leisure bike ride",
+        "Marathon distance (running)"
+      ],
       "whyInteresting": "By juxtaposing the span of the Akashi Kaikyō, the Great Belt, and the Verrazzano‑Narrows bridges with everyday journeys such as a city commute, a marathon, or a typical bike ride, the short visual instantly conveys just how massive these structures are in a relatable way.",
       "family": "infrastructure",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-07T11:51:24.889Z",
-      "updatedAt": "2026-12-07T11:51:24.889Z"
+      "updatedAt": "2026-12-07T11:54:19.172Z",
+      "videoSha256": "e42e0e186ccfc0c5451d97d88ff9073605f0425d908c9a6e39c6fba249d55c0e",
+      "artifactName": "short-short-2026-12-07-0f3479b82b54",
+      "artifactId": "16056358841",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "7ab58c1c-1f48-489b-a33f-ebff2611cd67",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "e42e0e186ccfc0c5451d97d88ff9073605f0425d908c9a6e39c6fba249d55c0e",
+        "metadataSha256": "713a847b25101185742917d68e14e44f58a6141d8d2fab78562a026abb6d4de3",
+        "requestedAt": "2026-12-07T11:54:19.769Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
