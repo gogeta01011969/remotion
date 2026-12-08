@@ -1321,18 +1321,24 @@
         "url": "https://www.youtube.com/shorts/zwgYGE5EiBs",
         "uploadedAt": "2026-12-07T11:54:24.390Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-08-727e9eda8931",
       "topic": "How fast the world’s fastest commercial trains are versus everyday transport modes",
       "metric": "speed",
       "scopeKey": "topic-727e9eda89312918",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "A silent side‑by‑side animation comparing the top speeds of Japan’s Shinkansen, France’s TGV, and China’s Fuxing against a city bus, a commuter bike, and a typical car lets viewers instantly see the speed gap, making high‑speed rail feel both impressive and accessible.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-08T03:41:07.151Z",
+      "updatedAt": "2026-12-08T03:41:07.151Z"
     }
-  ]
+  ],
+  "queue": []
 }
