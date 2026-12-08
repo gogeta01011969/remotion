@@ -1328,16 +1328,35 @@
       "metric": "speed",
       "scopeKey": "topic-727e9eda89312918",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Commuter bicycle",
+        "Typical city bus",
+        "Typical passenger car",
+        "Japan Shinkansen (N700 series)",
+        "France TGV (Euroduplex)",
+        "China Fuxing CR400AF"
+      ],
       "whyInteresting": "A silent side‑by‑side animation comparing the top speeds of Japan’s Shinkansen, France’s TGV, and China’s Fuxing against a city bus, a commuter bike, and a typical car lets viewers instantly see the speed gap, making high‑speed rail feel both impressive and accessible.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-08T03:41:07.151Z",
-      "updatedAt": "2026-12-08T03:41:07.151Z"
+      "updatedAt": "2026-12-08T03:43:53.149Z",
+      "videoSha256": "75fe65e2db8ecda923b470026b36b52709041fb1e4485c86884bd177f8e79c9d",
+      "artifactName": "short-short-2026-12-08-727e9eda8931",
+      "artifactId": "16133085283",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "c4511bd0-6760-4e10-9ce5-fa641facca68",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "75fe65e2db8ecda923b470026b36b52709041fb1e4485c86884bd177f8e79c9d",
+        "metadataSha256": "77a1376c06586decb168f4c5c5c2e5738a7f8ac3cab4b912e6fd5fb0fc521b82",
+        "requestedAt": "2026-12-08T03:43:54.056Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
