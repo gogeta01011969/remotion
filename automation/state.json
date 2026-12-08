@@ -1360,7 +1360,45 @@
         "url": "https://www.youtube.com/shorts/W09A4ivUpxU",
         "uploadedAt": "2026-12-08T03:43:57.913Z"
       }
+    },
+    {
+      "id": "short-2026-12-08-f27982682311",
+      "topic": "Heaviest everyday household appliances by mass",
+      "metric": "mass",
+      "scopeKey": "topic-f279826823117796",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Compares the weight of familiar appliances—from a toaster to a refrigerator to a washing machine—helping viewers appreciate the hidden heft behind common items and sparking curiosity about design and portability.",
+      "family": "mass-comparisons",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-08T12:16:08.023Z",
+      "updatedAt": "2026-12-08T12:16:08.023Z"
     }
   ],
-  "queue": []
+  "queue": [
+    {
+      "topic": "World's tallest trees compared to everyday vertical landmarks",
+      "metric": "height",
+      "scopeKey": "topic-89f620e4ab464c74",
+      "entityKeys": [],
+      "whyInteresting": "Shows how nature's giants dwarf familiar structures like houses, telephone poles, and skyscrapers, giving viewers an instant sense of scale that’s both awe‑inspiring and relatable.",
+      "family": "landmarks",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    },
+    {
+      "topic": "Largest commercial airplanes by wingspan versus common objects",
+      "metric": "wingspan",
+      "scopeKey": "topic-436ff958e5939747",
+      "entityKeys": [],
+      "whyInteresting": "Contrasts the massive wingspans of modern jets and historic airships with everyday items such as doors, highways, and sports courts, highlighting the engineering feats of aviation in a visually striking way.",
+      "family": "cross-category",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    }
+  ]
 }
