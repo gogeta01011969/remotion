@@ -1452,16 +1452,40 @@
       "metric": "wingspan",
       "scopeKey": "topic-436ff958e5939747",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Typical double garage door",
+        "Standard highway lane width (2 lanes)",
+        "Eurofighter Typhoon (wingspan)",
+        "Sailplane (DG-1000)",
+        "Space Shuttle (wing tip to tip)",
+        "Olympic swimming pool (short side)",
+        "Hindenburg (LZ 129)",
+        "Boeing 777‑300ER",
+        "Lockheed Martin C‑5 Galaxy",
+        "Airbus A380",
+        "Antonov An‑225 Mriya"
+      ],
       "whyInteresting": "Contrasts the massive wingspans of modern jets and historic airships with everyday items such as doors, highways, and sports courts, highlighting the engineering feats of aviation in a visually striking way.",
       "family": "cross-category",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-09T18:11:07.991Z",
-      "updatedAt": "2026-12-09T18:11:07.991Z"
+      "updatedAt": "2026-12-09T18:14:36.795Z",
+      "videoSha256": "c2fd32e9e23344f0256da6af11df23f137cf4ef0c3d8331b2cc5f6bb71bfa4f0",
+      "artifactName": "short-short-2026-12-09-436ff958e593",
+      "artifactId": "16318600572",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "4468f0de-6641-4d91-be39-25a51a13c144",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "c2fd32e9e23344f0256da6af11df23f137cf4ef0c3d8331b2cc5f6bb71bfa4f0",
+        "metadataSha256": "63249780a3a3ed2a13f95e100b30d20cf1ba6b7f7f2ca6a576ff8b2c0dac9ed7",
+        "requestedAt": "2026-12-09T18:14:37.478Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
