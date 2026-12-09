@@ -1445,18 +1445,24 @@
         "url": "https://www.youtube.com/shorts/BmmP6ru80yg",
         "uploadedAt": "2026-12-09T01:29:57.360Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-09-436ff958e593",
       "topic": "Largest commercial airplanes by wingspan versus common objects",
       "metric": "wingspan",
       "scopeKey": "topic-436ff958e5939747",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Contrasts the massive wingspans of modern jets and historic airships with everyday items such as doors, highways, and sports courts, highlighting the engineering feats of aviation in a visually striking way.",
       "family": "cross-category",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-09T18:11:07.991Z",
+      "updatedAt": "2026-12-09T18:11:07.991Z"
     }
-  ]
+  ],
+  "queue": []
 }
