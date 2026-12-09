@@ -1402,19 +1402,26 @@
         "url": "https://www.youtube.com/shorts/Q3zV6MVWYdw",
         "uploadedAt": "2026-12-08T12:19:04.945Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-09-89f620e4ab46",
       "topic": "World's tallest trees compared to everyday vertical landmarks",
       "metric": "height",
       "scopeKey": "topic-89f620e4ab464c74",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Shows how nature's giants dwarf familiar structures like houses, telephone poles, and skyscrapers, giving viewers an instant sense of scale that’s both awe‑inspiring and relatable.",
       "family": "landmarks",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
-    },
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-09T01:26:19.501Z",
+      "updatedAt": "2026-12-09T01:26:19.501Z"
+    }
+  ],
+  "queue": [
     {
       "topic": "Largest commercial airplanes by wingspan versus common objects",
       "metric": "wingspan",
