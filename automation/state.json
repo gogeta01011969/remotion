@@ -1409,16 +1409,39 @@
       "metric": "height",
       "scopeKey": "topic-89f620e4ab464c74",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Typical 2‑story house",
+        "Telephone pole",
+        "10‑story office building",
+        "Statue of Liberty (torch to base)",
+        "Giant Sequoia (General Sherman)",
+        "Mountain Ash (Eucalyptus regnans)",
+        "Coast Redwood (Hyperion)",
+        "Eiffel Tower",
+        "Empire State Building",
+        "Burj Khalifa"
+      ],
       "whyInteresting": "Shows how nature's giants dwarf familiar structures like houses, telephone poles, and skyscrapers, giving viewers an instant sense of scale that’s both awe‑inspiring and relatable.",
       "family": "landmarks",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-09T01:26:19.501Z",
-      "updatedAt": "2026-12-09T01:26:19.501Z"
+      "updatedAt": "2026-12-09T01:29:52.354Z",
+      "videoSha256": "a6273254df3b0003773285c0ff44e47de92330d7e02e99a79cea705586171d2f",
+      "artifactName": "short-short-2026-12-09-89f620e4ab46",
+      "artifactId": "16236709954",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "250a47ad-d8ae-4cbd-8e50-efea9cfe99d9",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "a6273254df3b0003773285c0ff44e47de92330d7e02e99a79cea705586171d2f",
+        "metadataSha256": "af9ad4bc90c839149ffcff9354a3016ba077acbebd17873f61f8cdd96259685e",
+        "requestedAt": "2026-12-09T01:29:52.988Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
