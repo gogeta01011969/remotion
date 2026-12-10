@@ -1489,6 +1489,23 @@
         "url": "https://www.youtube.com/shorts/LBb2bvR1qtw",
         "uploadedAt": "2026-12-09T18:14:41.613Z"
       }
+    },
+    {
+      "id": "short-2026-12-10-0f2b7ca8948f",
+      "topic": "World's longest suspension bridges compared to common travel distances",
+      "metric": "length",
+      "scopeKey": "topic-0f2b7ca8948f1841",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Places iconic bridges like the Akashi Kaikyō in context with everyday journeys—city blocks, bike rides, and a marathon—making the sheer length relatable and impressive.",
+      "family": "infrastructure",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-10T18:44:47.852Z",
+      "updatedAt": "2026-12-10T18:44:47.852Z"
     }
   ],
   "queue": []
