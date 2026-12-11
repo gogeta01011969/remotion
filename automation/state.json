@@ -1537,16 +1537,38 @@
       "metric": "wingspan",
       "scopeKey": "topic-acf97b07bcc2a276",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "London double‑decker bus",
+        "Two‑lane highway lane width (per lane)",
+        "Blue whale (body width)",
+        "Double‑garage door",
+        "Typical suburban street (two‑car width)",
+        "Standard basketball court (width)",
+        "Olympic swimming pool (length)",
+        "Soccer field (width)",
+        "Boeing 747‑8 Intercontinental"
+      ],
       "whyInteresting": "Shows how massive modern airliners are when you line them up against everyday objects like a double‑garage door or a swimming pool, giving viewers an instant visual sense of scale.",
       "family": "aircraft",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-11T22:16:47.958Z",
-      "updatedAt": "2026-12-11T22:16:47.958Z"
+      "updatedAt": "2026-12-11T22:20:12.560Z",
+      "videoSha256": "bc38768d851da3ec2560b7e6824a0e6d0da0f9c8b4c324d27c74baa0537d8584",
+      "artifactName": "short-short-2026-12-11-acf97b07bcc2",
+      "artifactId": "16575765138",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "1a9b24d0-0e61-430c-a1ae-98b1ee896156",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "bc38768d851da3ec2560b7e6824a0e6d0da0f9c8b4c324d27c74baa0537d8584",
+        "metadataSha256": "b7a7438b0c4cc8f42b3e71af35de938c169805f0ab295240f9f92c7655b0a1f7",
+        "requestedAt": "2026-12-11T22:20:13.337Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
