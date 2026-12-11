@@ -1530,7 +1530,45 @@
         "url": "https://www.youtube.com/shorts/OhDXR-UGGNQ",
         "uploadedAt": "2026-12-10T18:47:44.367Z"
       }
+    },
+    {
+      "id": "short-2026-12-11-acf97b07bcc2",
+      "topic": "World's largest passenger aircraft compared by wingspan",
+      "metric": "wingspan",
+      "scopeKey": "topic-acf97b07bcc2a276",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Shows how massive modern airliners are when you line them up against everyday objects like a double‑garage door or a swimming pool, giving viewers an instant visual sense of scale.",
+      "family": "aircraft",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-11T22:16:47.958Z",
+      "updatedAt": "2026-12-11T22:16:47.958Z"
     }
   ],
-  "queue": []
+  "queue": [
+    {
+      "topic": "Fastest commercial trains compared by speed",
+      "metric": "speed",
+      "scopeKey": "topic-37c8591cbec2fc35",
+      "entityKeys": [],
+      "whyInteresting": "Pits record‑breaking high‑speed rail against common transport modes like a city bus or a commuter bike, illustrating the dramatic time savings and technological leap in everyday travel.",
+      "family": "speed-comparisons",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    },
+    {
+      "topic": "Tallest skyscrapers in the world compared by height",
+      "metric": "height",
+      "scopeKey": "topic-324535fbf6c23bea",
+      "entityKeys": [],
+      "whyInteresting": "Stacks iconic towers from different continents next to familiar vertical references such as a two‑story house or a telephone pole, highlighting how human engineering pushes the skyward limits.",
+      "family": "landmarks",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    }
+  ]
 }
