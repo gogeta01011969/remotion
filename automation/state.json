@@ -1579,16 +1579,37 @@
       "metric": "speed",
       "scopeKey": "topic-37c8591cbec2fc35",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Commuter bicycle (road)",
+        "Typical intercity bus",
+        "Average city car (highway)",
+        "Indian Vande Bharat Express",
+        "Japanese Shinkansen N700 (bullet train)",
+        "French TGV Duplex",
+        "Eurostar e320 (London‑Paris)",
+        "Chinese CR400AF (Fuxing)"
+      ],
       "whyInteresting": "Pits record‑breaking high‑speed rail against common transport modes like a city bus or a commuter bike, illustrating the dramatic time savings and technological leap in everyday travel.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-12T17:15:03.868Z",
-      "updatedAt": "2026-12-12T17:15:03.868Z"
+      "updatedAt": "2026-12-12T17:18:26.137Z",
+      "videoSha256": "9764e9bf6c7150f2ce4f8059c76e6221c6b26a99771428df9e106ef158b22fef",
+      "artifactName": "short-short-2026-12-12-37c8591cbec2",
+      "artifactId": "16629101346",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "dede4f6f-c965-409f-9c06-43a37737078a",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "9764e9bf6c7150f2ce4f8059c76e6221c6b26a99771428df9e106ef158b22fef",
+        "metadataSha256": "049c765631755d0c84ab60bf00d94736e62e64bdbb3ce02bd11e4398d91342fc",
+        "requestedAt": "2026-12-12T17:18:27.011Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
