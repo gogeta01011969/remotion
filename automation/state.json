@@ -1572,19 +1572,26 @@
         "url": "https://www.youtube.com/shorts/lKBQnY-zDsk",
         "uploadedAt": "2026-12-11T22:20:17.349Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-12-37c8591cbec2",
       "topic": "Fastest commercial trains compared by speed",
       "metric": "speed",
       "scopeKey": "topic-37c8591cbec2fc35",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Pits record‑breaking high‑speed rail against common transport modes like a city bus or a commuter bike, illustrating the dramatic time savings and technological leap in everyday travel.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
-    },
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-12T17:15:03.868Z",
+      "updatedAt": "2026-12-12T17:15:03.868Z"
+    }
+  ],
+  "queue": [
     {
       "topic": "Tallest skyscrapers in the world compared by height",
       "metric": "height",
