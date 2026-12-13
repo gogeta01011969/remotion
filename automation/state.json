@@ -1620,16 +1620,39 @@
       "metric": "height",
       "scopeKey": "topic-324535fbf6c23bea",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Typical two‑story house",
+        "Standard telephone pole",
+        "Willis Tower (Chicago)",
+        "Petronas Twin Towers (Kuala Lumpur)",
+        "One World Trade Center (New York)",
+        "Lotte World Tower (Seoul)",
+        "Ping An Finance Center (Shenzhen)",
+        "Abraj Al‑Bait Clock Tower (Mecca)",
+        "Shanghai Tower (China)",
+        "Burj Khalifa (Dubai)"
+      ],
       "whyInteresting": "Stacks iconic towers from different continents next to familiar vertical references such as a two‑story house or a telephone pole, highlighting how human engineering pushes the skyward limits.",
       "family": "landmarks",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-13T22:06:50.542Z",
-      "updatedAt": "2026-12-13T22:06:50.542Z"
+      "updatedAt": "2026-12-13T22:09:58.997Z",
+      "videoSha256": "048478fb4d935b966e120119e715cee3724f0c4bdfb76b82f9c6fbd83f96a891",
+      "artifactName": "short-short-2026-12-13-324535fbf6c2",
+      "artifactId": "16698989052",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "9502c045-c8ba-45ac-93d0-7d48aa9cfc4b",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "048478fb4d935b966e120119e715cee3724f0c4bdfb76b82f9c6fbd83f96a891",
+        "metadataSha256": "798a164ff03872f505b72b42a5ae542e1f8b50e81f83685c2bb4cb8190e29e38",
+        "requestedAt": "2026-12-13T22:09:59.605Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
