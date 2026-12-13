@@ -1613,18 +1613,24 @@
         "url": "https://www.youtube.com/shorts/Us-3bqjFrQU",
         "uploadedAt": "2026-12-12T17:18:30.913Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-13-324535fbf6c2",
       "topic": "Tallest skyscrapers in the world compared by height",
       "metric": "height",
       "scopeKey": "topic-324535fbf6c23bea",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Stacks iconic towers from different continents next to familiar vertical references such as a two‑story house or a telephone pole, highlighting how human engineering pushes the skyward limits.",
       "family": "landmarks",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-13T22:06:50.542Z",
+      "updatedAt": "2026-12-13T22:06:50.542Z"
     }
-  ]
+  ],
+  "queue": []
 }
