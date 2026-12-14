@@ -1663,16 +1663,34 @@
       "metric": "diameter",
       "scopeKey": "topic-ad07efe35d5f63a3",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Soccer ball (FIFA size 5)",
+        "Basketball (NBA)",
+        "Medicine ball (heavy fitness ball)",
+        "Beach ball",
+        "Super‑balloon (record‑size party balloon)"
+      ],
       "whyInteresting": "Viewers instantly recognize the size differences between a basketball, soccer ball, beach ball, and a giant inflatable promotional sphere, making the visual contrast striking and shareable.",
       "family": "sports-equipment",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-14T17:45:37.850Z",
-      "updatedAt": "2026-12-14T17:45:37.850Z"
+      "updatedAt": "2026-12-14T17:47:19.256Z",
+      "videoSha256": "b1f92082c80ce2b74facae869c35b718713572451376d8a19e920e238d6bd1dc",
+      "artifactName": "short-short-2026-12-14-ad07efe35d5f",
+      "artifactId": "16789527165",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "966b1510-55de-4786-ac22-b09adfb43c11",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "b1f92082c80ce2b74facae869c35b718713572451376d8a19e920e238d6bd1dc",
+        "metadataSha256": "f4cf21352bffe09ff348d9a941e44374f959290ba9ade7d0480a4cfc7930fe95",
+        "requestedAt": "2026-12-14T17:47:19.885Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
