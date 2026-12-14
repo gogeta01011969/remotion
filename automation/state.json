@@ -1656,7 +1656,45 @@
         "url": "https://www.youtube.com/shorts/JE-LWF-vxOU",
         "uploadedAt": "2026-12-13T22:10:03.306Z"
       }
+    },
+    {
+      "id": "short-2026-12-14-ad07efe35d5f",
+      "topic": "World's biggest sports balls compared by diameter",
+      "metric": "diameter",
+      "scopeKey": "topic-ad07efe35d5f63a3",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Viewers instantly recognize the size differences between a basketball, soccer ball, beach ball, and a giant inflatable promotional sphere, making the visual contrast striking and shareable.",
+      "family": "sports-equipment",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-14T17:45:37.850Z",
+      "updatedAt": "2026-12-14T17:45:37.850Z"
     }
   ],
-  "queue": []
+  "queue": [
+    {
+      "topic": "Tallest everyday household items compared by height",
+      "metric": "height",
+      "scopeKey": "topic-a5f61966ad9f8e12",
+      "entityKeys": [],
+      "whyInteresting": "Stacking familiar objects like a fridge, standing ladder, washing machine, and a full-size wardrobe creates an immediate sense of scale that most people can relate to in their own homes.",
+      "family": "everyday-objects",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    },
+    {
+      "topic": "Fastest common personal transport modes compared by speed",
+      "metric": "speed",
+      "scopeKey": "topic-b91b168a0619541b",
+      "entityKeys": [],
+      "whyInteresting": "Contrasting the top speeds of a city bike, electric scooter, rollerblades, and a compact car highlights everyday choices and sparks curiosity about how quickly we can move without a driver’s license.",
+      "family": "speed-comparisons",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    }
+  ]
 }
