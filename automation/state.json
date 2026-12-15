@@ -1701,16 +1701,39 @@
       "metric": "height",
       "scopeKey": "topic-a5f61966ad9f8e12",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Coffee mug",
+        "Toothbrush",
+        "Ceiling fan",
+        "Kitchen chair",
+        "Washing machine",
+        "Refrigerator",
+        "Standing ladder",
+        "Interior door",
+        "Full‑size wardrobe",
+        "Ceiling height"
+      ],
       "whyInteresting": "Stacking familiar objects like a fridge, standing ladder, washing machine, and a full-size wardrobe creates an immediate sense of scale that most people can relate to in their own homes.",
       "family": "everyday-objects",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-15T20:48:14.665Z",
-      "updatedAt": "2026-12-15T20:48:14.665Z"
+      "updatedAt": "2026-12-15T20:50:30.092Z",
+      "videoSha256": "4112a2a0bcafb280f95524d57e87bd1110c1cc1d7ee0c63ec8b92fb66af2e6a4",
+      "artifactName": "short-short-2026-12-15-a5f61966ad9f",
+      "artifactId": "16928259480",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "7b53282d-d0b7-4696-b3c6-f3ba128544a0",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "4112a2a0bcafb280f95524d57e87bd1110c1cc1d7ee0c63ec8b92fb66af2e6a4",
+        "metadataSha256": "c96cd55af0ebb38127f7e28156e93b75822339f45bec2053e1ba6fd7ac581cf1",
+        "requestedAt": "2026-12-15T20:50:30.697Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
