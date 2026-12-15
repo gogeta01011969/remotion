@@ -1694,19 +1694,26 @@
         "url": "https://www.youtube.com/shorts/RQYMcnO9yL4",
         "uploadedAt": "2026-12-14T17:47:24.110Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-15-a5f61966ad9f",
       "topic": "Tallest everyday household items compared by height",
       "metric": "height",
       "scopeKey": "topic-a5f61966ad9f8e12",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Stacking familiar objects like a fridge, standing ladder, washing machine, and a full-size wardrobe creates an immediate sense of scale that most people can relate to in their own homes.",
       "family": "everyday-objects",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
-    },
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-15T20:48:14.665Z",
+      "updatedAt": "2026-12-15T20:48:14.665Z"
+    }
+  ],
+  "queue": [
     {
       "topic": "Fastest common personal transport modes compared by speed",
       "metric": "speed",
