@@ -1783,16 +1783,37 @@
       "metric": "volume",
       "scopeKey": "topic-8a7703e3686f0b3b",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Microwave oven",
+        "Dishwasher",
+        "Built‑in wall oven",
+        "Front‑load washing machine",
+        "Portable freezer chest",
+        "Double wall oven",
+        "Top‑freezer refrigerator",
+        "Side‑by‑side refrigerator"
+      ],
       "whyInteresting": "Viewers instantly recognize items like refrigerators, ovens, and dishwashers, and seeing how much space each actually occupies creates a surprising visual hierarchy that’s easy to grasp in a quick silent short.",
       "family": "storage-capacity",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-16T23:10:57.214Z",
-      "updatedAt": "2026-12-16T23:10:57.214Z"
+      "updatedAt": "2026-12-16T23:11:52.353Z",
+      "videoSha256": "272a89a8e5e2f422770fd5351d7c5b80d9a4f62159c612d6e1f482a9e3d9f0d9",
+      "artifactName": "short-short-2026-12-16-8a7703e3686f",
+      "artifactId": "17057509349",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "1a1f90bf-1b4e-49cd-956c-996381bb5dfa",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "272a89a8e5e2f422770fd5351d7c5b80d9a4f62159c612d6e1f482a9e3d9f0d9",
+        "metadataSha256": "170756a960c3c8647006478b1cde3e668f8020181c2c35397185cbccb652b981",
+        "requestedAt": "2026-12-16T23:11:52.982Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
