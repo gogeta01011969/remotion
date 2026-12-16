@@ -1744,16 +1744,35 @@
       "metric": "speed",
       "scopeKey": "topic-b91b168a0619541b",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Kick scooter (manual)",
+        "Segway personal transporter",
+        "City bike (upright)",
+        "Rollerblades (inline skates)",
+        "Electric scooter",
+        "Compact car (e.g., Honda Fit)"
+      ],
       "whyInteresting": "Contrasting the top speeds of a city bike, electric scooter, rollerblades, and a compact car highlights everyday choices and sparks curiosity about how quickly we can move without a driver’s license.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-16T15:32:40.636Z",
-      "updatedAt": "2026-12-16T15:32:40.636Z"
+      "updatedAt": "2026-12-16T15:34:37.416Z",
+      "videoSha256": "16b5af9da3ee140783228e083363cee793d4874258061dd7c58c5120d04b4ab7",
+      "artifactName": "short-short-2026-12-16-b91b168a0619",
+      "artifactId": "17017098230",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "d126145d-d602-4d81-84e6-1f5997d2a5e2",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "16b5af9da3ee140783228e083363cee793d4874258061dd7c58c5120d04b4ab7",
+        "metadataSha256": "8396dc8d8f7459f78065304d4327dcbe432fec08080898d75fe51aff370457fc",
+        "requestedAt": "2026-12-16T15:34:38.066Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
