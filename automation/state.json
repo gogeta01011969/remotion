@@ -1737,18 +1737,24 @@
         "url": "https://www.youtube.com/shorts/zoHr1k9tzYw",
         "uploadedAt": "2026-12-15T20:50:34.388Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-16-b91b168a0619",
       "topic": "Fastest common personal transport modes compared by speed",
       "metric": "speed",
       "scopeKey": "topic-b91b168a0619541b",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Contrasting the top speeds of a city bike, electric scooter, rollerblades, and a compact car highlights everyday choices and sparks curiosity about how quickly we can move without a driver’s license.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-16T15:32:40.636Z",
+      "updatedAt": "2026-12-16T15:32:40.636Z"
     }
-  ]
+  ],
+  "queue": []
 }
