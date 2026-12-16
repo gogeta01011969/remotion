@@ -1776,7 +1776,45 @@
         "url": "https://www.youtube.com/shorts/ymznjAAu4cg",
         "uploadedAt": "2026-12-16T15:34:42.103Z"
       }
+    },
+    {
+      "id": "short-2026-12-16-8a7703e3686f",
+      "topic": "World's largest everyday kitchen appliances by volume",
+      "metric": "volume",
+      "scopeKey": "topic-8a7703e3686f0b3b",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Viewers instantly recognize items like refrigerators, ovens, and dishwashers, and seeing how much space each actually occupies creates a surprising visual hierarchy that’s easy to grasp in a quick silent short.",
+      "family": "storage-capacity",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-16T23:10:57.214Z",
+      "updatedAt": "2026-12-16T23:10:57.214Z"
     }
   ],
-  "queue": []
+  "queue": [
+    {
+      "topic": "Tallest common household furniture pieces compared to everyday vertical references",
+      "metric": "height",
+      "scopeKey": "topic-f0ea2db9cd314717",
+      "entityKeys": [],
+      "whyInteresting": "Everyone knows a dining table, a bookshelf, or a standing lamp; stacking them against familiar height markers (doorframe, ceiling height) reveals unexpected size gaps and makes the comparison instantly relatable.",
+      "family": "everyday-objects",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    },
+    {
+      "topic": "Fastest popular personal electric transport devices by top speed",
+      "metric": "speed",
+      "scopeKey": "topic-d114e3112aaf52da",
+      "entityKeys": [],
+      "whyInteresting": "From e‑scooters and hoverboards to electric skateboards and compact EVs, the race of everyday tech shows how quickly modern micro‑mobility can move, delivering a clear, eye‑catching showdown for a broad audience.",
+      "family": "speed-comparisons",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    }
+  ]
 }
