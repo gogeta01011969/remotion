@@ -1899,7 +1899,35 @@
         "url": "https://www.youtube.com/shorts/idGMwBlkbKU",
         "uploadedAt": "2026-12-17T16:50:36.206Z"
       }
+    },
+    {
+      "id": "short-2026-12-17-71c56f4c54e7",
+      "topic": "Largest sports balls by diameter across different games",
+      "metric": "diameter",
+      "scopeKey": "topic-71c56f4c54e7e585",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "A colorful visual lineup of balls most people have handled—from a soccer ball to a beach ball—highlights surprising size differences that spark curiosity about each sport’s equipment.",
+      "family": "sports-equipment",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-17T21:26:15.358Z",
+      "updatedAt": "2026-12-17T21:26:15.358Z"
     }
   ],
-  "queue": []
+  "queue": [
+    {
+      "topic": "Fastest common personal transport modes compared by top speed",
+      "metric": "speed",
+      "scopeKey": "topic-22a9a5f1169fb7b6",
+      "entityKeys": [],
+      "whyInteresting": "Pits everyday ways of getting around—kick scooters, e‑bikes, electric skateboards—against each other, letting viewers instantly see which option wins the speed race and why it matters for daily commutes.",
+      "family": "speed-comparisons",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    }
+  ]
 }
