@@ -1865,16 +1865,37 @@
       "metric": "speed",
       "scopeKey": "topic-d114e3112aaf52da",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Hoverboard (Razor Hovertrax)",
+        "Segway Ninebot S (self‑balancing scooter)",
+        "Razor A5 kick‑scooter (electric version)",
+        "Electric bike (e‑bike)",
+        "Xiaomi M365 e‑scooter",
+        "Boosted Mini X electric skateboard",
+        "Inmotion V11 electric unicycle",
+        "Renault Twizy (compact EV)"
+      ],
       "whyInteresting": "From e‑scooters and hoverboards to electric skateboards and compact EVs, the race of everyday tech shows how quickly modern micro‑mobility can move, delivering a clear, eye‑catching showdown for a broad audience.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-17T16:48:01.719Z",
-      "updatedAt": "2026-12-17T16:48:01.719Z"
+      "updatedAt": "2026-12-17T16:50:31.532Z",
+      "videoSha256": "d79e14e845a3a9eeb7a13385604e622a8683fb64538bc3557fd0bc4ecfaadcaa",
+      "artifactName": "short-short-2026-12-17-d114e3112aaf",
+      "artifactId": "17138569154",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "ded2320b-57e6-483d-8a6b-1a240647f7a0",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "d79e14e845a3a9eeb7a13385604e622a8683fb64538bc3557fd0bc4ecfaadcaa",
+        "metadataSha256": "534622fe226bef5dd39c5a38dcff3ecded06e07cd9d634ee0756f3da53cf1914",
+        "requestedAt": "2026-12-17T16:50:32.362Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
