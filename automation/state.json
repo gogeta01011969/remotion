@@ -1824,16 +1824,37 @@
       "metric": "height",
       "scopeKey": "topic-f0ea2db9cd314717",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Dining table (standard)",
+        "Room divider screen (folding)",
+        "Standing floor lamp",
+        "Bookshelf (5‑shelf)",
+        "Wardrobe (average)",
+        "Doorframe (standard interior)",
+        "Tall floor‑to‑ceiling bookshelf",
+        "Ceiling height (average home)"
+      ],
       "whyInteresting": "Everyone knows a dining table, a bookshelf, or a standing lamp; stacking them against familiar height markers (doorframe, ceiling height) reveals unexpected size gaps and makes the comparison instantly relatable.",
       "family": "everyday-objects",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-17T10:18:15.520Z",
-      "updatedAt": "2026-12-17T10:18:15.520Z"
+      "updatedAt": "2026-12-17T10:20:59.769Z",
+      "videoSha256": "0e5c6671333e61def286ee0dff4f521d5490c5ec76e63997a34981332ea47dea",
+      "artifactName": "short-short-2026-12-17-f0ea2db9cd31",
+      "artifactId": "17104126678",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "79433ebc-6aeb-449d-a4a0-4f6d37f21b53",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "0e5c6671333e61def286ee0dff4f521d5490c5ec76e63997a34981332ea47dea",
+        "metadataSha256": "20b74659c62c59fff67df5ae3570ceb87d52e239cd67c7157c33895c7141437a",
+        "requestedAt": "2026-12-17T10:21:00.616Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
