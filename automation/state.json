@@ -1906,16 +1906,39 @@
       "metric": "diameter",
       "scopeKey": "topic-71c56f4c54e7e585",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Table tennis ball",
+        "Golf ball",
+        "Tennis ball",
+        "Baseball",
+        "Volleyball",
+        "Soccer ball (size 5)",
+        "Rugby ball (union)",
+        "American football (NFL)",
+        "Gymnastics medicine ball",
+        "Beach ball"
+      ],
       "whyInteresting": "A colorful visual lineup of balls most people have handled—from a soccer ball to a beach ball—highlights surprising size differences that spark curiosity about each sport’s equipment.",
       "family": "sports-equipment",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-17T21:26:15.358Z",
-      "updatedAt": "2026-12-17T21:26:15.358Z"
+      "updatedAt": "2026-12-17T21:28:51.645Z",
+      "videoSha256": "1ee1b517ba62410d1a3d0caf4f68d54485ceaa1d6ba9bcee73ab67ed1ac5324b",
+      "artifactName": "short-short-2026-12-17-71c56f4c54e7",
+      "artifactId": "17165727056",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "0decc576-d8c9-4c40-87a2-3d18c7e02971",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "1ee1b517ba62410d1a3d0caf4f68d54485ceaa1d6ba9bcee73ab67ed1ac5324b",
+        "metadataSha256": "b3fb03f8efd9d2145e3664f43c7311e3a7ed6d74717573f01b0ecc4870f98f37",
+        "requestedAt": "2026-12-17T21:28:52.529Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
