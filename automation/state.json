@@ -1858,18 +1858,24 @@
         "url": "https://www.youtube.com/shorts/rPoGunmYOe8",
         "uploadedAt": "2026-12-17T10:21:04.655Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-17-d114e3112aaf",
       "topic": "Fastest popular personal electric transport devices by top speed",
       "metric": "speed",
       "scopeKey": "topic-d114e3112aaf52da",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "From e‑scooters and hoverboards to electric skateboards and compact EVs, the race of everyday tech shows how quickly modern micro‑mobility can move, delivering a clear, eye‑catching showdown for a broad audience.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-17T16:48:01.719Z",
+      "updatedAt": "2026-12-17T16:48:01.719Z"
     }
-  ]
+  ],
+  "queue": []
 }
