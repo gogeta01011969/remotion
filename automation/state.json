@@ -1817,19 +1817,26 @@
         "url": "https://www.youtube.com/shorts/kPcXhZS50jY",
         "uploadedAt": "2026-12-16T23:11:57.455Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-17-f0ea2db9cd31",
       "topic": "Tallest common household furniture pieces compared to everyday vertical references",
       "metric": "height",
       "scopeKey": "topic-f0ea2db9cd314717",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Everyone knows a dining table, a bookshelf, or a standing lamp; stacking them against familiar height markers (doorframe, ceiling height) reveals unexpected size gaps and makes the comparison instantly relatable.",
       "family": "everyday-objects",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
-    },
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-17T10:18:15.520Z",
+      "updatedAt": "2026-12-17T10:18:15.520Z"
+    }
+  ],
+  "queue": [
     {
       "topic": "Fastest popular personal electric transport devices by top speed",
       "metric": "speed",
