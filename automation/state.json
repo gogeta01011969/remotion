@@ -1949,16 +1949,39 @@
       "metric": "speed",
       "scopeKey": "topic-22a9a5f1169fb7b6",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Hoverboard (self‑balancing)",
+        "Kick scooter (manual)",
+        "Segway personal transporter",
+        "Bicycle (road)",
+        "Electric skateboard",
+        "Electric kick scooter",
+        "E‑bike (pedelec)",
+        "Public electric tram (stop‑to‑stop)",
+        "Compact electric car (city)",
+        "Motorcycle (scooter style)"
+      ],
       "whyInteresting": "Pits everyday ways of getting around—kick scooters, e‑bikes, electric skateboards—against each other, letting viewers instantly see which option wins the speed race and why it matters for daily commutes.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-18T11:32:47.927Z",
-      "updatedAt": "2026-12-18T11:32:47.927Z"
+      "updatedAt": "2026-12-18T11:35:15.060Z",
+      "videoSha256": "029bb8becaf5298f91f852e7f19868419f65574c00ffcacd12a3d9795578e1b6",
+      "artifactName": "short-short-2026-12-18-22a9a5f1169f",
+      "artifactId": "17222047453",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "d3a11a71-3dc3-403f-a511-e0b0ea2162ec",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "029bb8becaf5298f91f852e7f19868419f65574c00ffcacd12a3d9795578e1b6",
+        "metadataSha256": "6868db20743478689fd6b50b591131a05bf73e8426864c23f798b814ae22b3e7",
+        "requestedAt": "2026-12-18T11:35:15.707Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
