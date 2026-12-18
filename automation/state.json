@@ -1985,7 +1985,45 @@
         "url": "https://www.youtube.com/shorts/EQ1I0iBF7LQ",
         "uploadedAt": "2026-12-18T11:35:19.457Z"
       }
+    },
+    {
+      "id": "short-2026-12-18-5be8ec45802a",
+      "topic": "Heaviest common household items by mass",
+      "metric": "mass",
+      "scopeKey": "topic-5be8ec45802afda6",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Comparing the weight of a typical cast‑iron skillet, a full‑size laundry detergent bottle, a small dumbbell set, and a standard vacuum cleaner lets viewers guess which everyday object is surprisingly heavy, sparking curiosity and quick mental math.",
+      "family": "mass-comparisons",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-18T18:17:29.973Z",
+      "updatedAt": "2026-12-18T18:17:29.973Z"
     }
   ],
-  "queue": []
+  "queue": [
+    {
+      "topic": "Longest common garden tools by length",
+      "metric": "length",
+      "scopeKey": "topic-a3d163cfc25d32aa",
+      "entityKeys": [],
+      "whyInteresting": "Garden rakes, pruning shears, hose reels, and wheelbarrows are familiar to most people; visualizing them side‑by‑side highlights unexpected size differences and gives a satisfying, instantly understandable comparison.",
+      "family": "cross-category",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    },
+    {
+      "topic": "Largest everyday kitchen utensils by length",
+      "metric": "length",
+      "scopeKey": "topic-f361c566b66e50b5",
+      "entityKeys": [],
+      "whyInteresting": "Viewers instantly recognize spatulas, rolling pins, and kitchen knives, and seeing how a giant rolling pin dwarfs a standard chef's knife creates a striking visual scale that’s both fun and relatable.",
+      "family": "everyday-objects",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    }
+  ]
 }
