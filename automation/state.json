@@ -1992,16 +1992,37 @@
       "metric": "mass",
       "scopeKey": "topic-5be8ec45802afda6",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Ceramic dinner plate (large, 30 cm)",
+        "Electric kettle (1.7 L)",
+        "Box of paper towels (12 packs)",
+        "Laundry detergent bottle (full, 2 L)",
+        "Standing floor lamp (metal, 1.5 m tall)",
+        "Cast‑iron skillet (12‑inch)",
+        "Standard upright vacuum cleaner",
+        "Small dumbbell set (pair, 5 kg each)"
+      ],
       "whyInteresting": "Comparing the weight of a typical cast‑iron skillet, a full‑size laundry detergent bottle, a small dumbbell set, and a standard vacuum cleaner lets viewers guess which everyday object is surprisingly heavy, sparking curiosity and quick mental math.",
       "family": "mass-comparisons",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-18T18:17:29.973Z",
-      "updatedAt": "2026-12-18T18:17:29.973Z"
+      "updatedAt": "2026-12-18T18:19:58.575Z",
+      "videoSha256": "e60f8d3a358a8000d2a3971fc80d28a73dff66ce9bbe061084c9c4289f408f42",
+      "artifactName": "short-short-2026-12-18-5be8ec45802a",
+      "artifactId": "17255076062",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "11ebd1ee-328b-4359-b30f-8f49d13c9800",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "e60f8d3a358a8000d2a3971fc80d28a73dff66ce9bbe061084c9c4289f408f42",
+        "metadataSha256": "6dd65703e98252f2c0c653126d68d730e4c966a44428a7ca9505ea1bd30b7aaa",
+        "requestedAt": "2026-12-18T18:20:01.308Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
