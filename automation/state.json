@@ -2015,13 +2015,16 @@
       "artifactName": "short-short-2026-12-18-5be8ec45802a",
       "artifactId": "17255076062",
       "youtube": {
-        "status": "uploading",
+        "status": "uploaded",
         "intentId": "11ebd1ee-328b-4359-b30f-8f49d13c9800",
         "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
         "videoSha256": "e60f8d3a358a8000d2a3971fc80d28a73dff66ce9bbe061084c9c4289f408f42",
         "metadataSha256": "6dd65703e98252f2c0c653126d68d730e4c966a44428a7ca9505ea1bd30b7aaa",
         "requestedAt": "2026-12-18T18:20:01.308Z",
-        "privacy": "public"
+        "privacy": "public",
+        "videoId": "--Ze1J5ufPA",
+        "url": "https://www.youtube.com/shorts/--Ze1J5ufPA",
+        "uploadedAt": "2026-12-18T18:20:06.289Z"
       }
     }
   ],
