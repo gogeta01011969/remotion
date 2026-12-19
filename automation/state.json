@@ -2033,16 +2033,39 @@
       "metric": "length",
       "scopeKey": "topic-a3d163cfc25d32aa",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Hand trowel",
+        "Pruning shears",
+        "Garden hose (30 m coil)",
+        "Garden sprinkler (rotary)",
+        "Garden fork",
+        "Hose reel (compact)",
+        "Wheelbarrow (standard)",
+        "Garden rake",
+        "Garden cart (two‑wheel)",
+        "Long-handled garden hoe"
+      ],
       "whyInteresting": "Garden rakes, pruning shears, hose reels, and wheelbarrows are familiar to most people; visualizing them side‑by‑side highlights unexpected size differences and gives a satisfying, instantly understandable comparison.",
       "family": "cross-category",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-19T08:26:09.636Z",
-      "updatedAt": "2026-12-19T08:26:09.636Z"
+      "updatedAt": "2026-12-19T08:28:42.911Z",
+      "videoSha256": "828ac7d9689dae2778479d7e070a609108a105fecc7f43ed76aa64b99d7a4124",
+      "artifactName": "short-short-2026-12-19-a3d163cfc25d",
+      "artifactId": "17300128877",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "8f4bb298-676d-43db-b916-446ca3cb9da7",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "828ac7d9689dae2778479d7e070a609108a105fecc7f43ed76aa64b99d7a4124",
+        "metadataSha256": "7a44952123f9edc65116aef7e79e41d1d12005d803928eab618c764e8a2b91e9",
+        "requestedAt": "2026-12-19T08:28:43.701Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
