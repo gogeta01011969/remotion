@@ -2069,18 +2069,24 @@
         "url": "https://www.youtube.com/shorts/r7jpMJnrG8M",
         "uploadedAt": "2026-12-19T08:28:47.374Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-19-f361c566b66e",
       "topic": "Largest everyday kitchen utensils by length",
       "metric": "length",
       "scopeKey": "topic-f361c566b66e50b5",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Viewers instantly recognize spatulas, rolling pins, and kitchen knives, and seeing how a giant rolling pin dwarfs a standard chef's knife creates a striking visual scale that’s both fun and relatable.",
       "family": "everyday-objects",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-19T17:15:28.808Z",
+      "updatedAt": "2026-12-19T17:15:28.808Z"
     }
-  ]
+  ],
+  "queue": []
 }
