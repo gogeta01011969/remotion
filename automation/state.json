@@ -2026,19 +2026,26 @@
         "url": "https://www.youtube.com/shorts/--Ze1J5ufPA",
         "uploadedAt": "2026-12-18T18:20:06.289Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-19-a3d163cfc25d",
       "topic": "Longest common garden tools by length",
       "metric": "length",
       "scopeKey": "topic-a3d163cfc25d32aa",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Garden rakes, pruning shears, hose reels, and wheelbarrows are familiar to most people; visualizing them side‑by‑side highlights unexpected size differences and gives a satisfying, instantly understandable comparison.",
       "family": "cross-category",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
-    },
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-19T08:26:09.636Z",
+      "updatedAt": "2026-12-19T08:26:09.636Z"
+    }
+  ],
+  "queue": [
     {
       "topic": "Largest everyday kitchen utensils by length",
       "metric": "length",
