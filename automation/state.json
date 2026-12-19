@@ -2076,16 +2076,39 @@
       "metric": "length",
       "scopeKey": "topic-f361c566b66e50b5",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Paring knife",
+        "Kitchen shears",
+        "Whisk",
+        "Silicone spatula",
+        "Chef's knife",
+        "Pizza cutter (wheel)",
+        "Spatula (metal)",
+        "Pasta cutter (hand)",
+        "Ladle (large)",
+        "Rolling pin"
+      ],
       "whyInteresting": "Viewers instantly recognize spatulas, rolling pins, and kitchen knives, and seeing how a giant rolling pin dwarfs a standard chef's knife creates a striking visual scale that’s both fun and relatable.",
       "family": "everyday-objects",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-19T17:15:28.808Z",
-      "updatedAt": "2026-12-19T17:15:28.808Z"
+      "updatedAt": "2026-12-19T17:18:06.819Z",
+      "videoSha256": "76a72ce20dd990d1edad9713c396afb5d5d3410720bc751e101f77d506f3276d",
+      "artifactName": "short-short-2026-12-19-f361c566b66e",
+      "artifactId": "17320877388",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "9cf6b5d5-5b60-4f8c-952e-ced86de74a50",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "76a72ce20dd990d1edad9713c396afb5d5d3410720bc751e101f77d506f3276d",
+        "metadataSha256": "145f0a0c622d9a0f162dcc7c1d1fc0d1ec1b9e1a5909361454a29f20edcf7bc9",
+        "requestedAt": "2026-12-19T17:18:07.543Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
