@@ -2112,6 +2112,23 @@
         "url": "https://www.youtube.com/shorts/PWE4y3H52eU",
         "uploadedAt": "2026-12-19T17:18:11.990Z"
       }
+    },
+    {
+      "id": "short-2026-12-20-0cd86d1e4ec4",
+      "topic": "Tallest everyday household furniture pieces compared by height",
+      "metric": "height",
+      "scopeKey": "topic-0cd86d1e4ec404ff",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Stacks familiar items like a coffee table, bookshelf, and wardrobe against everyday vertical references (doorframe, ceiling), giving a clear visual sense of how much space common furniture occupies.",
+      "family": "everyday-objects",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-20T12:46:21.204Z",
+      "updatedAt": "2026-12-20T12:46:21.204Z"
     }
   ],
   "queue": []
