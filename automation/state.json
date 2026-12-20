@@ -2119,16 +2119,34 @@
       "metric": "height",
       "scopeKey": "topic-0cd86d1e4ec404ff",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Coffee table",
+        "Bookshelf",
+        "Doorframe (standard interior)",
+        "Wardrobe",
+        "Ceiling (average room)"
+      ],
       "whyInteresting": "Stacks familiar items like a coffee table, bookshelf, and wardrobe against everyday vertical references (doorframe, ceiling), giving a clear visual sense of how much space common furniture occupies.",
       "family": "everyday-objects",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-20T12:46:21.204Z",
-      "updatedAt": "2026-12-20T12:46:21.204Z"
+      "updatedAt": "2026-12-20T12:48:00.424Z",
+      "videoSha256": "39f9b885b250f31bd57f3712864f0ca6446f3e49ff8cab7a2f19a44d904c654e",
+      "artifactName": "short-short-2026-12-20-0cd86d1e4ec4",
+      "artifactId": "17365818824",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "17c17f53-511a-4450-a5e8-5b9681c7ec67",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "39f9b885b250f31bd57f3712864f0ca6446f3e49ff8cab7a2f19a44d904c654e",
+        "metadataSha256": "f62209eec1420db3a9d23d6a8fe3454b7d3a3d4776336a9595edc1aa9c3e5dbd",
+        "requestedAt": "2026-12-20T12:48:01.049Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
