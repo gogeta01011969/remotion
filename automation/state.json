@@ -2157,16 +2157,36 @@
       "metric": "height",
       "scopeKey": "topic-3b0d95e312454a75",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Little Mermaid (Denmark)",
+        "Moai of Easter Island (Chile)",
+        "Great Buddha of Kamakura (Japan)",
+        "Christ the Redeemer (Brazil)",
+        "The Motherland Calls (Russia)",
+        "Statue of Liberty (USA)",
+        "Spring Temple Buddha (China)"
+      ],
       "whyInteresting": "Statues are globally recognizable landmarks; seeing how a classic like the Statue of Liberty stacks up against modern giants such as the Spring Temple Buddha creates an instant visual wow factor.",
       "family": "landmarks",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-20T19:29:00.979Z",
-      "updatedAt": "2026-12-20T19:29:00.979Z"
+      "updatedAt": "2026-12-20T19:31:09.484Z",
+      "videoSha256": "8b8b80193733f5b88159be8c81844b2b7eeabad2b7b258cb5cd7137d961a97ac",
+      "artifactName": "short-short-2026-12-20-3b0d95e31245",
+      "artifactId": "17383787134",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "c42974e9-d09d-485e-aae4-4d3ee720d3a5",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "8b8b80193733f5b88159be8c81844b2b7eeabad2b7b258cb5cd7137d961a97ac",
+        "metadataSha256": "b6d453162d2bd4b2edcb9b0584517be43cd169527470a97430f9390a6be5ca96",
+        "requestedAt": "2026-12-20T19:31:10.179Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
