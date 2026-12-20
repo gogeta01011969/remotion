@@ -2150,7 +2150,45 @@
         "url": "https://www.youtube.com/shorts/x1Sw_1BzVk4",
         "uploadedAt": "2026-12-20T12:48:04.917Z"
       }
+    },
+    {
+      "id": "short-2026-12-20-3b0d95e31245",
+      "topic": "World's tallest iconic statues compared by height",
+      "metric": "height",
+      "scopeKey": "topic-3b0d95e312454a75",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Statues are globally recognizable landmarks; seeing how a classic like the Statue of Liberty stacks up against modern giants such as the Spring Temple Buddha creates an instant visual wow factor.",
+      "family": "landmarks",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-20T19:29:00.979Z",
+      "updatedAt": "2026-12-20T19:29:00.979Z"
     }
   ],
-  "queue": []
+  "queue": [
+    {
+      "topic": "Longest commercial passenger airplanes compared by length",
+      "metric": "length",
+      "scopeKey": "topic-57f81dd391af2cdc",
+      "entityKeys": [],
+      "whyInteresting": "Air travel is universal, and the sheer size difference between a Boeing 737, an Airbus A380, and the upcoming ultra‑long‑range aircraft makes for a dramatic side‑by‑side visual that most viewers can instantly grasp.",
+      "family": "cross-category",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    },
+    {
+      "topic": "Heaviest common household appliances compared by mass",
+      "metric": "mass",
+      "scopeKey": "topic-4020520385bbe294",
+      "entityKeys": [],
+      "whyInteresting": "Everyone knows the weight of a fridge, washing machine, or dryer; contrasting their masses highlights everyday objects that surprisingly dominate our homes, delivering a relatable and eye‑catching comparison.",
+      "family": "mass-comparisons",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    }
+  ]
 }
