@@ -2190,19 +2190,26 @@
         "url": "https://www.youtube.com/shorts/hukeGvZIjYI",
         "uploadedAt": "2026-12-20T19:31:15.517Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-21-57f81dd391af",
       "topic": "Longest commercial passenger airplanes compared by length",
       "metric": "length",
       "scopeKey": "topic-57f81dd391af2cdc",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Air travel is universal, and the sheer size difference between a Boeing 737, an Airbus A380, and the upcoming ultra‑long‑range aircraft makes for a dramatic side‑by‑side visual that most viewers can instantly grasp.",
       "family": "cross-category",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
-    },
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-21T09:18:28.071Z",
+      "updatedAt": "2026-12-21T09:18:28.071Z"
+    }
+  ],
+  "queue": [
     {
       "topic": "Heaviest common household appliances compared by mass",
       "metric": "mass",
