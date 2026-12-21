@@ -2197,16 +2197,34 @@
       "metric": "length",
       "scopeKey": "topic-57f81dd391af2cdc",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Boeing 737‑800",
+        "Airbus A321XLR",
+        "Boeing 787‑10 Dreamliner",
+        "Airbus A380‑800",
+        "Airbus A350‑1000"
+      ],
       "whyInteresting": "Air travel is universal, and the sheer size difference between a Boeing 737, an Airbus A380, and the upcoming ultra‑long‑range aircraft makes for a dramatic side‑by‑side visual that most viewers can instantly grasp.",
       "family": "cross-category",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-21T09:18:28.071Z",
-      "updatedAt": "2026-12-21T09:18:28.071Z"
+      "updatedAt": "2026-12-21T09:20:07.893Z",
+      "videoSha256": "1244f3457d8a91de8b80a842d82d4bf4985062eb4896a256a17ab21cabde057e",
+      "artifactName": "short-short-2026-12-21-57f81dd391af",
+      "artifactId": "17422349350",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "8e7b9c00-e530-43ab-8e0d-efb302587093",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "1244f3457d8a91de8b80a842d82d4bf4985062eb4896a256a17ab21cabde057e",
+        "metadataSha256": "9ee5f85507d6e012cf40929e19c51792182b44461980c487cbee8d0901a6f0be",
+        "requestedAt": "2026-12-21T09:20:08.504Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
