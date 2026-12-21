@@ -2235,16 +2235,37 @@
       "metric": "mass",
       "scopeKey": "topic-4020520385bbe294",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Toaster",
+        "Upright vacuum cleaner",
+        "Microwave oven",
+        "Electric oven (stand‑alone)",
+        "Dishwasher (built‑in)",
+        "Clothes dryer (electric)",
+        "Washing machine (front‑load)",
+        "Refrigerator (full‑size)"
+      ],
       "whyInteresting": "Everyone knows the weight of a fridge, washing machine, or dryer; contrasting their masses highlights everyday objects that surprisingly dominate our homes, delivering a relatable and eye‑catching comparison.",
       "family": "mass-comparisons",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-21T22:10:02.408Z",
-      "updatedAt": "2026-12-21T22:10:02.408Z"
+      "updatedAt": "2026-12-21T22:12:20.603Z",
+      "videoSha256": "7b562131059dbbabd2977be93a4c41e9db54900b61c869181369f3935365a3f7",
+      "artifactName": "short-short-2026-12-21-4020520385bb",
+      "artifactId": "17484707793",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "013e570d-6517-48a8-84c0-9f1f8825b513",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "7b562131059dbbabd2977be93a4c41e9db54900b61c869181369f3935365a3f7",
+        "metadataSha256": "aed337c33775c3aaecf5cecc62f965c2f5cc2b37483145b1b5bf6bc75b059935",
+        "requestedAt": "2026-12-21T22:12:21.376Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
