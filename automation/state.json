@@ -2319,16 +2319,34 @@
       "metric": "height",
       "scopeKey": "topic-2dd2b0fe51061244",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Garden shed",
+        "Garden arbor",
+        "Pergola",
+        "Raised greenhouse",
+        "Playhouse"
+      ],
       "whyInteresting": "From a typical garden shed to a raised greenhouse, a pergola, a garden arbor, and a small playhouse, the visual stack shows how much vertical space everyday outdoor items can occupy.",
       "family": "cross-category",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-22T16:25:47.515Z",
-      "updatedAt": "2026-12-22T16:25:47.515Z"
+      "updatedAt": "2026-12-22T16:27:39.011Z",
+      "videoSha256": "990503458c4d11f0817ac9c1491a8c1f85c279e069e0226a74ad265eff6a7aaf",
+      "artifactName": "short-short-2026-12-22-2dd2b0fe5106",
+      "artifactId": "17568362504",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "89d87181-e56c-47d6-9653-6471b4aec191",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "990503458c4d11f0817ac9c1491a8c1f85c279e069e0226a74ad265eff6a7aaf",
+        "metadataSha256": "e35b85a8d0a43575d2821ad6a9ec2860331a1ff770b2fdc71d0e2f369acf18da",
+        "requestedAt": "2026-12-22T16:27:40.018Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
