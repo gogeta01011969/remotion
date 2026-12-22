@@ -2312,7 +2312,35 @@
         "url": "https://www.youtube.com/shorts/aaSAlLeaI7c",
         "uploadedAt": "2026-12-22T07:54:34.583Z"
       }
+    },
+    {
+      "id": "short-2026-12-22-2dd2b0fe5106",
+      "topic": "Tallest common garden structures compared by height",
+      "metric": "height",
+      "scopeKey": "topic-2dd2b0fe51061244",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "From a typical garden shed to a raised greenhouse, a pergola, a garden arbor, and a small playhouse, the visual stack shows how much vertical space everyday outdoor items can occupy.",
+      "family": "cross-category",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-22T16:25:47.515Z",
+      "updatedAt": "2026-12-22T16:25:47.515Z"
     }
   ],
-  "queue": []
+  "queue": [
+    {
+      "topic": "Fastest popular personal watercraft by top speed",
+      "metric": "speed",
+      "scopeKey": "topic-351db33c541f286a",
+      "entityKeys": [],
+      "whyInteresting": "Comparing a paddleboard, a personal water scooter, a small inflatable boat, a jet ski, and a compact electric surfboard highlights surprising speed ranges in recreational water gear that many viewers use or have seen.",
+      "family": "speed-comparisons",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    }
+  ]
 }
