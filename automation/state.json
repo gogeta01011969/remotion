@@ -2269,6 +2269,23 @@
         "url": "https://www.youtube.com/shorts/hFkP_HMTgLw",
         "uploadedAt": "2026-12-21T22:12:25.442Z"
       }
+    },
+    {
+      "id": "short-2026-12-22-60d005008f63",
+      "topic": "Fastest common personal electric transport devices by top speed",
+      "metric": "speed",
+      "scopeKey": "topic-60d005008f63fd8c",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Urban commuters love quick rides; comparing the top speeds of hoverboards, e‑scooters, and e‑bikes lets viewers instantly see which gadget wins the race, fueling aspirational buying decisions.",
+      "family": "speed-comparisons",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-22T07:51:17.203Z",
+      "updatedAt": "2026-12-22T07:51:17.203Z"
     }
   ],
   "queue": []
