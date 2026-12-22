@@ -2276,16 +2276,39 @@
       "metric": "speed",
       "scopeKey": "topic-60d005008f63fd8c",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Electric wheelchair (compact)",
+        "Hoverboard (self‑balancing board)",
+        "Electric roller skates",
+        "Electric scooter (foldable commuter)",
+        "Self‑balancing electric unicycle",
+        "Electric skateboard",
+        "Electric bike (fat‑tire off‑road)",
+        "Electric scooter (stand‑up)",
+        "E‑bike (pedal‑assist)",
+        "Electric go‑kart (recreational)"
+      ],
       "whyInteresting": "Urban commuters love quick rides; comparing the top speeds of hoverboards, e‑scooters, and e‑bikes lets viewers instantly see which gadget wins the race, fueling aspirational buying decisions.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-22T07:51:17.203Z",
-      "updatedAt": "2026-12-22T07:51:17.203Z"
+      "updatedAt": "2026-12-22T07:54:29.593Z",
+      "videoSha256": "75d6f010d283d900ea638cee6248871696b73c5330114cf996885984b8223961",
+      "artifactName": "short-short-2026-12-22-60d005008f63",
+      "artifactId": "17522973793",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "06a20d88-cce3-4087-909b-8c9b0856f961",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "75d6f010d283d900ea638cee6248871696b73c5330114cf996885984b8223961",
+        "metadataSha256": "d7ce83cd18ffe7dcd51ef3230e8a9a4dfc97f02945dded58369bb355c12bc5fe",
+        "requestedAt": "2026-12-22T07:54:30.424Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
