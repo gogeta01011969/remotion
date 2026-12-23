@@ -2350,18 +2350,24 @@
         "url": "https://www.youtube.com/shorts/qfRe-iMy76o",
         "uploadedAt": "2026-12-22T16:27:43.781Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-23-351db33c541f",
       "topic": "Fastest popular personal watercraft by top speed",
       "metric": "speed",
       "scopeKey": "topic-351db33c541f286a",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Comparing a paddleboard, a personal water scooter, a small inflatable boat, a jet ski, and a compact electric surfboard highlights surprising speed ranges in recreational water gear that many viewers use or have seen.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-23T11:42:29.889Z",
+      "updatedAt": "2026-12-23T11:42:29.889Z"
     }
-  ]
+  ],
+  "queue": []
 }
