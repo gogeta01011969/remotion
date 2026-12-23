@@ -2395,16 +2395,38 @@
       "metric": "height",
       "scopeKey": "topic-3f91cd62c2ebf7d2",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "African Baobab (Adansonia digitata)",
+        "Kauri (Agathis australis)",
+        "Bald Cypress (Taxodium distichum)",
+        "Japanese Cedar (Cryptomeria japonica)",
+        "Giant Sequoia (General Grant)",
+        "Coast Redwood (General Sherman)",
+        "Sitka Spruce (Picea sitchensis)",
+        "Australian Mountain Ash (Eucalyptus regnans)",
+        "Coast Redwood (Hyperion)"
+      ],
       "whyInteresting": "Shows nature's extreme vertical growth, letting viewers compare iconic giants like the coast redwoods, giant sequoias, and eucalyptus, highlighting how a single measurement can span continents and centuries.",
       "family": "trees-plants",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-23T21:26:35.180Z",
-      "updatedAt": "2026-12-23T21:26:35.180Z"
+      "updatedAt": "2026-12-23T21:28:55.564Z",
+      "videoSha256": "46390d2e5751300839e4e54488e3f9ffc3b4dd89c5da671d7a069a3a78fc5aaf",
+      "artifactName": "short-short-2026-12-23-3f91cd62c2eb",
+      "artifactId": "17709895411",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "d00d111a-c85d-414c-b8c7-ab02fc00d87b",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "46390d2e5751300839e4e54488e3f9ffc3b4dd89c5da671d7a069a3a78fc5aaf",
+        "metadataSha256": "251b0a6a23f03166790d6f058b165a6ccdac424a9d223d96f91ed95e55a5b9b2",
+        "requestedAt": "2026-12-23T21:28:56.276Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
