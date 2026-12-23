@@ -2388,6 +2388,23 @@
         "url": "https://www.youtube.com/shorts/j9StYyJcoHc",
         "uploadedAt": "2026-12-23T11:44:19.409Z"
       }
+    },
+    {
+      "id": "short-2026-12-23-3f91cd62c2eb",
+      "topic": "World's tallest trees by height",
+      "metric": "height",
+      "scopeKey": "topic-3f91cd62c2ebf7d2",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Shows nature's extreme vertical growth, letting viewers compare iconic giants like the coast redwoods, giant sequoias, and eucalyptus, highlighting how a single measurement can span continents and centuries.",
+      "family": "trees-plants",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-23T21:26:35.180Z",
+      "updatedAt": "2026-12-23T21:26:35.180Z"
     }
   ],
   "queue": []
