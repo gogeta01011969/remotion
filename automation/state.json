@@ -2377,13 +2377,16 @@
       "artifactName": "short-short-2026-12-23-351db33c541f",
       "artifactId": "17658966025",
       "youtube": {
-        "status": "uploading",
+        "status": "uploaded",
         "intentId": "5d19f379-ff2d-4f67-8c42-7f365365c523",
         "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
         "videoSha256": "8d1865584f9f4c150b4c7799edea10886b2f04c416a4851575ff12e5a440ead7",
         "metadataSha256": "eeeefc913932235e82e4246a3665a2b52123fdd8abe2645df4478b198acda93c",
         "requestedAt": "2026-12-23T11:44:15.135Z",
-        "privacy": "public"
+        "privacy": "public",
+        "videoId": "j9StYyJcoHc",
+        "url": "https://www.youtube.com/shorts/j9StYyJcoHc",
+        "uploadedAt": "2026-12-23T11:44:19.409Z"
       }
     }
   ],
