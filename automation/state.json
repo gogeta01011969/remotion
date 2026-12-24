@@ -2473,6 +2473,23 @@
         "url": "https://www.youtube.com/shorts/dXP35rK_my0",
         "uploadedAt": "2026-12-24T10:50:37.587Z"
       }
+    },
+    {
+      "id": "short-2026-12-24-4566ac0302bd",
+      "topic": "Fastest personal electric transport devices by top speed",
+      "metric": "speed",
+      "scopeKey": "topic-4566ac0302bdf716",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Highlights the rapid evolution of everyday mobility, letting viewers compare the surprising speeds of devices they might see on city streets, sparking curiosity about future commuting.",
+      "family": "speed-comparisons",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-24T22:06:51.193Z",
+      "updatedAt": "2026-12-24T22:06:51.193Z"
     }
   ],
   "queue": []
