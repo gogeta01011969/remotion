@@ -2480,16 +2480,39 @@
       "metric": "speed",
       "scopeKey": "topic-4566ac0302bdf716",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Electric wheelchair (high‑performance)",
+        "Hoverboard (self‑balancing scooter)",
+        "Electric bike (pedelec, 250 W)",
+        "Segway Ninebot S‑MAX",
+        "Electric skateboard (e.g., Boosted Mini)",
+        "Electric scooter (e.g., Xiaomi Mi Pro 2)",
+        "Electric unicycle (e.g., InMotion V11)",
+        "Electric bike (speed pedelec, 500 W)",
+        "Electric longboard (motorized)",
+        "Electric kick‑scooter (adult, high‑power)"
+      ],
       "whyInteresting": "Highlights the rapid evolution of everyday mobility, letting viewers compare the surprising speeds of devices they might see on city streets, sparking curiosity about future commuting.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-24T22:06:51.193Z",
-      "updatedAt": "2026-12-24T22:06:51.193Z"
+      "updatedAt": "2026-12-24T22:10:01.504Z",
+      "videoSha256": "8e70e1e644bef75f4370573e83d31b91dd1f88e1ef1e4c47bd0eddde262c2b23",
+      "artifactName": "short-short-2026-12-24-4566ac0302bd",
+      "artifactId": "17805365833",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "53382576-c25f-4599-9c60-b662e6ff41ba",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "8e70e1e644bef75f4370573e83d31b91dd1f88e1ef1e4c47bd0eddde262c2b23",
+        "metadataSha256": "d0ce86f08055448c2ca8d22a4777ab4989d7b4540fab174bafdf58e88b4e2727",
+        "requestedAt": "2026-12-24T22:10:02.382Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
