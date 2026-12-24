@@ -2430,6 +2430,23 @@
         "url": "https://www.youtube.com/shorts/q3s0N5T9ndA",
         "uploadedAt": "2026-12-23T21:29:01.734Z"
       }
+    },
+    {
+      "id": "short-2026-12-24-c8bcae0cafef",
+      "topic": "Tallest common household storage items by height",
+      "metric": "height",
+      "scopeKey": "topic-c8bcae0cafef07cb",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "From a standard wardrobe to a floor‑to‑ceiling bookcase, the visual stack of familiar storage pieces shows how much vertical space we actually use at home.",
+      "family": "everyday-objects",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-24T10:48:26.270Z",
+      "updatedAt": "2026-12-24T10:48:26.270Z"
     }
   ],
   "queue": []
