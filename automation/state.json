@@ -2437,16 +2437,39 @@
       "metric": "height",
       "scopeKey": "topic-c8bcae0cafef07cb",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Compact shoe rack (5‑tier)",
+        "Utility chest (plastic)",
+        "Standard metal filing cabinet (4‑drawer)",
+        "Wall‑mounted floating shelf unit (stacked)",
+        "Free‑standing laundry drying rack",
+        "Corner floor lamp with storage basket",
+        "Standard wardrobe (2‑door)",
+        "Bunk‑bed frame with storage drawers",
+        "Tall kitchen pantry cabinet",
+        "Floor‑to‑ceiling bookcase"
+      ],
       "whyInteresting": "From a standard wardrobe to a floor‑to‑ceiling bookcase, the visual stack of familiar storage pieces shows how much vertical space we actually use at home.",
       "family": "everyday-objects",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-24T10:48:26.270Z",
-      "updatedAt": "2026-12-24T10:48:26.270Z"
+      "updatedAt": "2026-12-24T10:50:33.126Z",
+      "videoSha256": "ec3d74df0ab5ae01c5f2bd1cd6474f0937f42f29507a7241366d1d511f7ddcb9",
+      "artifactName": "short-short-2026-12-24-c8bcae0cafef",
+      "artifactId": "17761765724",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "0fa1f67e-a003-4716-bcef-380159e33363",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "ec3d74df0ab5ae01c5f2bd1cd6474f0937f42f29507a7241366d1d511f7ddcb9",
+        "metadataSha256": "8f02a4aa0952da044bd2b2eeefcb4ede32e3d59c15d8f1a1873aa5876c3a2aef",
+        "requestedAt": "2026-12-24T10:50:33.764Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
