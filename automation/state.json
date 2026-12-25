@@ -2566,16 +2566,37 @@
       "metric": "height",
       "scopeKey": "topic-7ed5f5cd1fc64abd",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Great Sphinx of Giza (Egypt)",
+        "Christ the Redeemer (Brazil)",
+        "The Motherland Calls (Russia)",
+        "Statue of Liberty (USA)",
+        "Laykyun Sekkya (Myanmar)",
+        "Ushiku Daibutsu (Japan)",
+        "Spring Temple Buddha (China)",
+        "Statue of Unity (India)"
+      ],
       "whyInteresting": "Pits globally recognized monuments against each other, revealing surprising rank‑orders—like how a modern Asian statue towers over classic Western landmarks—while staying visually striking.",
       "family": "landmarks",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-25T19:25:07.189Z",
-      "updatedAt": "2026-12-25T19:25:07.189Z"
+      "updatedAt": "2026-12-25T19:27:04.456Z",
+      "videoSha256": "261ba51100393195d6dc85b3b5a5b833fbc7094f27643debc6c533ff4727d677",
+      "artifactName": "short-short-2026-12-25-7ed5f5cd1fc6",
+      "artifactId": "17868511811",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "183d8a3d-5ff2-41c2-876f-a45235529c11",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "261ba51100393195d6dc85b3b5a5b833fbc7094f27643debc6c533ff4727d677",
+        "metadataSha256": "0fff7541976a644aaecc42de3b45ede473bca3a5da4029af6dee62c82269e32e",
+        "requestedAt": "2026-12-25T19:27:05.092Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
