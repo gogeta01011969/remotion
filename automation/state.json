@@ -2559,19 +2559,26 @@
         "url": "https://www.youtube.com/shorts/M8VLgciK6Bo",
         "uploadedAt": "2026-12-25T12:33:16.094Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-25-7ed5f5cd1fc6",
       "topic": "Tallest iconic statues around the world",
       "metric": "height",
       "scopeKey": "topic-7ed5f5cd1fc64abd",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Pits globally recognized monuments against each other, revealing surprising rank‑orders—like how a modern Asian statue towers over classic Western landmarks—while staying visually striking.",
       "family": "landmarks",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
-    },
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-25T19:25:07.189Z",
+      "updatedAt": "2026-12-25T19:25:07.189Z"
+    }
+  ],
+  "queue": [
     {
       "topic": "Fastest personal electric transport devices",
       "metric": "speed",
