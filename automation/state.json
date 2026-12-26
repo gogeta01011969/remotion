@@ -2607,16 +2607,38 @@
       "metric": "speed",
       "scopeKey": "topic-5a4d20b71fa93529",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Self‑balancing hoverboard (e.g., Swagtron T6)",
+        "Foldable electric scooter (e.g., Xiaomi Mi M365)",
+        "Kick‑fold electric scooter (e.g., Segway Ninebot ES4)",
+        "Compact electric bike (e.g., RadPower RadCity)",
+        "Electric skateboard (e.g., Boosted Mini)",
+        "Electric unicycle (e.g., InMotion V11)",
+        "High‑power electric bike (e.g., Specialized Turbo Vado)",
+        "Electric motorcycle‑style scooter (e.g., Super Soco TC)",
+        "Electric scooter with seat (e.g., Dualtron Thunder)"
+      ],
       "whyInteresting": "Compares the top speeds of everyday e‑mobility gadgets that many people see on city streets, highlighting the surprising performance gap between a foldable scooter and a high‑power electric bike.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-26T08:57:41.484Z",
-      "updatedAt": "2026-12-26T08:57:41.484Z"
+      "updatedAt": "2026-12-26T09:00:22.788Z",
+      "videoSha256": "7be39f02b926b0d3d26eadfe37c96bea999258435720c8bc21cb8a8027fb2831",
+      "artifactName": "short-short-2026-12-26-5a4d20b71fa9",
+      "artifactId": "17902618046",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "b5ef92d1-581e-49d7-94d6-3b03576e3d48",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "7be39f02b926b0d3d26eadfe37c96bea999258435720c8bc21cb8a8027fb2831",
+        "metadataSha256": "62ac12d7056a1783d10e07e0a6f3bbbb114dddc3d2970b38d8097fba81bb6be4",
+        "requestedAt": "2026-12-26T09:00:23.533Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
