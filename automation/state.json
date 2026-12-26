@@ -2600,18 +2600,24 @@
         "url": "https://www.youtube.com/shorts/Zk0bWhssz6I",
         "uploadedAt": "2026-12-25T19:27:08.504Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-26-5a4d20b71fa9",
       "topic": "Fastest personal electric transport devices",
       "metric": "speed",
       "scopeKey": "topic-5a4d20b71fa93529",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Compares the top speeds of everyday e‑mobility gadgets that many people see on city streets, highlighting the surprising performance gap between a foldable scooter and a high‑power electric bike.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-26T08:57:41.484Z",
+      "updatedAt": "2026-12-26T08:57:41.484Z"
     }
-  ]
+  ],
+  "queue": []
 }
