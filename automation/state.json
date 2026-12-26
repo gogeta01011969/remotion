@@ -2642,7 +2642,45 @@
         "url": "https://www.youtube.com/shorts/9bsTzQidnAg",
         "uploadedAt": "2026-12-26T09:00:27.847Z"
       }
+    },
+    {
+      "id": "short-2026-12-26-52838eb1a726",
+      "topic": "Popular household pets compared by average lifespan",
+      "metric": "duration",
+      "scopeKey": "topic-52838eb1a726f4b8",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Pet owners love to know how long their companions stay with them. Showing the lifespan range from hamsters to dogs and cats creates an emotional hook and sparks conversation about pet care.",
+      "family": "lifespans-durations",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-26T17:49:46.092Z",
+      "updatedAt": "2026-12-26T17:49:46.092Z"
     }
   ],
-  "queue": []
+  "queue": [
+    {
+      "topic": "Common kitchen appliances compared by height",
+      "metric": "height",
+      "scopeKey": "topic-0eddcf7c7f028e06",
+      "entityKeys": [],
+      "whyInteresting": "Everyone recognizes these items, and the visual stack of a toaster, microwave, blender, and fridge instantly shows how much countertop space they occupy, making the comparison both relatable and useful for small‑kitchen planning.",
+      "family": "everyday-objects",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    },
+    {
+      "topic": "Everyday transportation modes compared by top speed",
+      "metric": "speed",
+      "scopeKey": "topic-bbfc5f9cc839d70a",
+      "entityKeys": [],
+      "whyInteresting": "From a city bike to a commuter train, the speed differences are dramatic yet easy to visualize, highlighting how quickly we can move across a city and prompting viewers to think about their own travel choices.",
+      "family": "speed-comparisons",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    }
+  ]
 }
