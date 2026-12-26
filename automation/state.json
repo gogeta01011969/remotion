@@ -2649,16 +2649,39 @@
       "metric": "duration",
       "scopeKey": "topic-52838eb1a726f4b8",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Hamster",
+        "Betta fish",
+        "Guinea pig",
+        "Rabbit",
+        "Budgerigar (parakeet)",
+        "Goldfish",
+        "Dog",
+        "Cat",
+        "Parrot (African Grey)",
+        "Tortoise (Greek)"
+      ],
       "whyInteresting": "Pet owners love to know how long their companions stay with them. Showing the lifespan range from hamsters to dogs and cats creates an emotional hook and sparks conversation about pet care.",
       "family": "lifespans-durations",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-26T17:49:46.092Z",
-      "updatedAt": "2026-12-26T17:49:46.092Z"
+      "updatedAt": "2026-12-26T17:52:09.476Z",
+      "videoSha256": "63a91b226fd56d24d3c1f811f46c95d9064f3bb622d422933d42954b7c4531d0",
+      "artifactName": "short-short-2026-12-26-52838eb1a726",
+      "artifactId": "17926666090",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "591ee259-4167-42db-8cf3-623ccef28bae",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "63a91b226fd56d24d3c1f811f46c95d9064f3bb622d422933d42954b7c4531d0",
+        "metadataSha256": "af033373933f61cdf79c2b4200b4073919913a0e59cc966d52658a6d8196f730",
+        "requestedAt": "2026-12-26T17:52:10.105Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
