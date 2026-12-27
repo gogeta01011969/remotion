@@ -2692,16 +2692,36 @@
       "metric": "height",
       "scopeKey": "topic-0eddcf7c7f028e06",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Toaster",
+        "Coffee maker",
+        "Blender",
+        "Microwave",
+        "Dishwasher",
+        "Oven",
+        "Refrigerator"
+      ],
       "whyInteresting": "Everyone recognizes these items, and the visual stack of a toaster, microwave, blender, and fridge instantly shows how much countertop space they occupy, making the comparison both relatable and useful for small‑kitchen planning.",
       "family": "everyday-objects",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-27T13:50:26.018Z",
-      "updatedAt": "2026-12-27T13:50:26.018Z"
+      "updatedAt": "2026-12-27T13:52:14.402Z",
+      "videoSha256": "0f9e03f75fe7a0080006bc64d5c6c9ddf2dc7979181f38f804e9214d6822a3d9",
+      "artifactName": "short-short-2026-12-27-0eddcf7c7f02",
+      "artifactId": "17979890937",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "7765d1d7-2a41-4be2-af8b-3f7f39dfaf53",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "0f9e03f75fe7a0080006bc64d5c6c9ddf2dc7979181f38f804e9214d6822a3d9",
+        "metadataSha256": "a46783d8f59d66ddccc87ec3cc9794f9bd7c7fd414082dcd178a30d880496516",
+        "requestedAt": "2026-12-27T13:52:15.116Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
