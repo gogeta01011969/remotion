@@ -2685,19 +2685,26 @@
         "url": "https://www.youtube.com/shorts/y9puVpfSX_c",
         "uploadedAt": "2026-12-26T17:52:13.721Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-27-0eddcf7c7f02",
       "topic": "Common kitchen appliances compared by height",
       "metric": "height",
       "scopeKey": "topic-0eddcf7c7f028e06",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Everyone recognizes these items, and the visual stack of a toaster, microwave, blender, and fridge instantly shows how much countertop space they occupy, making the comparison both relatable and useful for small‑kitchen planning.",
       "family": "everyday-objects",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
-    },
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-27T13:50:26.018Z",
+      "updatedAt": "2026-12-27T13:50:26.018Z"
+    }
+  ],
+  "queue": [
     {
       "topic": "Everyday transportation modes compared by top speed",
       "metric": "speed",
