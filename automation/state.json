@@ -2725,18 +2725,24 @@
         "url": "https://www.youtube.com/shorts/6HCxdBvWCoA",
         "uploadedAt": "2026-12-27T13:52:18.867Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-27-bbfc5f9cc839",
       "topic": "Everyday transportation modes compared by top speed",
       "metric": "speed",
       "scopeKey": "topic-bbfc5f9cc839d70a",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "From a city bike to a commuter train, the speed differences are dramatic yet easy to visualize, highlighting how quickly we can move across a city and prompting viewers to think about their own travel choices.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-27T19:57:48.230Z",
+      "updatedAt": "2026-12-27T19:57:48.230Z"
     }
-  ]
+  ],
+  "queue": []
 }
