@@ -2732,16 +2732,38 @@
       "metric": "speed",
       "scopeKey": "topic-bbfc5f9cc839d70a",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Kick scooter",
+        "City bike",
+        "Electric scooter",
+        "City bus",
+        "Metro train",
+        "Commuter rail",
+        "Car (compact)",
+        "High‑speed train",
+        "Domestic flight"
+      ],
       "whyInteresting": "From a city bike to a commuter train, the speed differences are dramatic yet easy to visualize, highlighting how quickly we can move across a city and prompting viewers to think about their own travel choices.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-27T19:57:48.230Z",
-      "updatedAt": "2026-12-27T19:57:48.230Z"
+      "updatedAt": "2026-12-27T20:00:43.315Z",
+      "videoSha256": "7f9155d80db695c82c43de8becbb298022703831a28e9c03583a637b5c00e012",
+      "artifactName": "short-short-2026-12-27-bbfc5f9cc839",
+      "artifactId": "17997597371",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "d96a28c4-5dad-41f1-8092-be93917b59ca",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "7f9155d80db695c82c43de8becbb298022703831a28e9c03583a637b5c00e012",
+        "metadataSha256": "ac09b88520ae0e339c55ea09b9caf6e763aafdd3e24a329c2f419f7b0260ed26",
+        "requestedAt": "2026-12-27T20:00:44.222Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
