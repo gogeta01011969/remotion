@@ -2767,6 +2767,23 @@
         "url": "https://www.youtube.com/shorts/wWhiCzcVMfQ",
         "uploadedAt": "2026-12-27T20:00:49.509Z"
       }
+    },
+    {
+      "id": "short-2026-12-28-732c10c407f5",
+      "topic": "Largest common household storage containers by volume",
+      "metric": "volume",
+      "scopeKey": "topic-732c10c407f57a87",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Shows how much everyday items like suitcases, moving boxes, and pantry bins can hold, letting viewers instantly grasp the scale of storage space in their own homes.",
+      "family": "storage-capacity",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-28T10:01:00.048Z",
+      "updatedAt": "2026-12-28T10:01:00.048Z"
     }
   ],
   "queue": []
