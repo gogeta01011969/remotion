@@ -2809,7 +2809,45 @@
         "url": "https://www.youtube.com/shorts/FxB0kal9Qxc",
         "uploadedAt": "2026-12-28T10:02:28.655Z"
       }
+    },
+    {
+      "id": "short-2026-12-29-888ca16b5e6f",
+      "topic": "Tallest popular outdoor play structures by height",
+      "metric": "height",
+      "scopeKey": "topic-888ca16b5e6f419c",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Parents and kids can instantly see which backyard play equipment reaches sky‑high, helping decisions on space, safety, and wow‑factor.",
+      "family": "cross-category",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-29T08:45:09.442Z",
+      "updatedAt": "2026-12-29T08:45:09.442Z"
     }
   ],
-  "queue": []
+  "queue": [
+    {
+      "topic": "Largest common household appliances by volume",
+      "metric": "volume",
+      "scopeKey": "topic-de1e407d1f9f5219",
+      "entityKeys": [],
+      "whyInteresting": "Shows how much space everyday gadgets occupy, letting viewers instantly grasp why some items dominate kitchen real‑estate while others stay compact.",
+      "family": "storage-capacity",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    },
+    {
+      "topic": "Fastest widely‑used personal electric devices by top speed",
+      "metric": "speed",
+      "scopeKey": "topic-0fd86fbc1270cb7b",
+      "entityKeys": [],
+      "whyInteresting": "Compares the real‑world speed of everyday electric transport options, revealing surprising leaders and guiding viewers on the quickest way to zip around town.",
+      "family": "speed-comparisons",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    }
+  ]
 }
