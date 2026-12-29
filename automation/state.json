@@ -2850,19 +2850,26 @@
         "url": "https://www.youtube.com/shorts/D1kA_pkZfVU",
         "uploadedAt": "2026-12-29T08:47:36.634Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-29-de1e407d1f9f",
       "topic": "Largest common household appliances by volume",
       "metric": "volume",
       "scopeKey": "topic-de1e407d1f9f5219",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Shows how much space everyday gadgets occupy, letting viewers instantly grasp why some items dominate kitchen real‑estate while others stay compact.",
       "family": "storage-capacity",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
-    },
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-29T21:55:00.203Z",
+      "updatedAt": "2026-12-29T21:55:00.203Z"
+    }
+  ],
+  "queue": [
     {
       "topic": "Fastest widely‑used personal electric devices by top speed",
       "metric": "speed",
