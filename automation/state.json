@@ -2891,18 +2891,24 @@
         "url": "https://www.youtube.com/shorts/uRiYGQWY7gg",
         "uploadedAt": "2026-12-29T21:55:58.181Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2026-12-30-0fd86fbc1270",
       "topic": "Fastest widely‑used personal electric devices by top speed",
       "metric": "speed",
       "scopeKey": "topic-0fd86fbc1270cb7b",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Compares the real‑world speed of everyday electric transport options, revealing surprising leaders and guiding viewers on the quickest way to zip around town.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-30T12:05:39.122Z",
+      "updatedAt": "2026-12-30T12:05:39.122Z"
     }
-  ]
+  ],
+  "queue": []
 }
