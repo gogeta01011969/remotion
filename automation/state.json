@@ -2898,16 +2898,37 @@
       "metric": "speed",
       "scopeKey": "topic-0fd86fbc1270cb7b",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Hoverboard (self‑balancing scooter)",
+        "Segway PT (two‑wheel self‑balancing)",
+        "Electric unicycle (single‑wheel)",
+        "Electric bicycle (e‑bike, pedal‑assist)",
+        "Electric kick‑scooter (foldable, commuter)",
+        "Electric skateboard (longboard style)",
+        "Electric scooter (e.g., Xiaomi Mi Pro 2)",
+        "Compact electric car (e.g., Renault Zoe)"
+      ],
       "whyInteresting": "Compares the real‑world speed of everyday electric transport options, revealing surprising leaders and guiding viewers on the quickest way to zip around town.",
       "family": "speed-comparisons",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-30T12:05:39.122Z",
-      "updatedAt": "2026-12-30T12:05:39.122Z"
+      "updatedAt": "2026-12-30T12:07:53.118Z",
+      "videoSha256": "f00e6234094f5762fefdabe9e1f9e551b1ca5dc49f80e320bf3d5c991ee95653",
+      "artifactName": "short-short-2026-12-30-0fd86fbc1270",
+      "artifactId": "18239013646",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "c2c25ac0-9dcc-4d30-95f2-38bba083f51b",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "f00e6234094f5762fefdabe9e1f9e551b1ca5dc49f80e320bf3d5c991ee95653",
+        "metadataSha256": "1a33c39a349eaa61ca8344b499aa1b795311999b27713282f5493a07a2279ce8",
+        "requestedAt": "2026-12-30T12:07:53.752Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
