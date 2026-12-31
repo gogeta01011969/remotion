@@ -2932,6 +2932,23 @@
         "url": "https://www.youtube.com/shorts/gg6Y58IG1nQ",
         "uploadedAt": "2026-12-30T12:07:57.696Z"
       }
+    },
+    {
+      "id": "short-2026-12-31-c5e4265b3bf6",
+      "topic": "Longest common kitchen knives by length",
+      "metric": "length",
+      "scopeKey": "topic-c5e4265b3bf62db4",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Shows how blade size varies across everyday cooking tools—from petite paring knives to massive carving swords—making the visual size contrast instantly relatable for home cooks.",
+      "family": "everyday-objects",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-31T11:26:10.698Z",
+      "updatedAt": "2026-12-31T11:26:10.698Z"
     }
   ],
   "queue": []
