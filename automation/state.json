@@ -2986,16 +2986,39 @@
       "metric": "height",
       "scopeKey": "topic-d19fe85710a8fe81",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Petronas Twin Towers (each)",
+        "International Commerce Centre",
+        "Taipei 101",
+        "Guangzhou CTF Finance Centre",
+        "One World Trade Center",
+        "Lotte World Tower",
+        "Ping An Finance Center",
+        "Abraj Al Bait Clock Tower",
+        "Shanghai Tower",
+        "Burj Khalifa"
+      ],
       "whyInteresting": "Seeing how modern megastructures stack up against each other makes the scale of human engineering instantly clear, and the list includes recognizable landmarks that most viewers have seen in media or travel.",
       "family": "landmarks",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2026-12-31T22:46:31.200Z",
-      "updatedAt": "2026-12-31T22:46:31.200Z"
+      "updatedAt": "2026-12-31T22:49:24.973Z",
+      "videoSha256": "ecb675914b6d0ff035725dc22200e0d85657d545234e8c7ece0574e04caa09e7",
+      "artifactName": "short-short-2026-12-31-d19fe85710a8",
+      "artifactId": "18364019034",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "d29499e9-9cbf-44e7-8c71-5c58c1a35534",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "ecb675914b6d0ff035725dc22200e0d85657d545234e8c7ece0574e04caa09e7",
+        "metadataSha256": "73dd55476132b085cd1e560a2d0c1079755efe9551f1c823f0291d647874f855",
+        "requestedAt": "2026-12-31T22:49:25.819Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": []
