@@ -2979,6 +2979,23 @@
         "url": "https://www.youtube.com/shorts/yEefH_l5MyU",
         "uploadedAt": "2026-12-31T11:29:23.089Z"
       }
+    },
+    {
+      "id": "short-2026-12-31-d19fe85710a8",
+      "topic": "Tallest iconic skyscrapers around the world",
+      "metric": "height",
+      "scopeKey": "topic-d19fe85710a8fe81",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "Seeing how modern megastructures stack up against each other makes the scale of human engineering instantly clear, and the list includes recognizable landmarks that most viewers have seen in media or travel.",
+      "family": "landmarks",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2026-12-31T22:46:31.200Z",
+      "updatedAt": "2026-12-31T22:46:31.200Z"
     }
   ],
   "queue": []
