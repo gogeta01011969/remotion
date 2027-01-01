@@ -3022,7 +3022,45 @@
         "url": "https://www.youtube.com/shorts/q4rcrCsRaKA",
         "uploadedAt": "2026-12-31T22:49:29.649Z"
       }
+    },
+    {
+      "id": "short-2027-01-01-947ce43ee519",
+      "topic": "Standard sports fields compared by length",
+      "metric": "length",
+      "scopeKey": "topic-947ce43ee519b7a8",
+      "entityKeys": [],
+      "actualEntityKeys": [],
+      "whyInteresting": "From a soccer pitch to a basketball court to a tennis baseline, the lengths are familiar to many fans. Showing them on a single scale highlights how much more space some games require, sparking quick “wow” reactions.",
+      "family": "sports-equipment",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2027-01-01T13:53:46.334Z",
+      "updatedAt": "2027-01-01T13:53:46.334Z"
     }
   ],
-  "queue": []
+  "queue": [
+    {
+      "topic": "Everyday household appliances compared by mass",
+      "metric": "mass",
+      "scopeKey": "topic-99247db84390a586",
+      "entityKeys": [],
+      "whyInteresting": "Most people have lifted a toaster, a microwave, or a washing machine at some point. Displaying their actual weights side‑by‑side makes the hidden heft of common gadgets tangible and prompts relatable comments about moving day.",
+      "family": "mass-comparisons",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    },
+    {
+      "topic": "Common fruits compared by diameter",
+      "metric": "diameter",
+      "scopeKey": "topic-ba3c4b19720f3856",
+      "entityKeys": [],
+      "whyInteresting": "Viewers instantly recognize each fruit, and the visual side‑by‑side size comparison reveals surprising size gaps—like how a watermelon dwarfs a typical orange—making the short both educational and eye‑catching.",
+      "family": "worlds",
+      "angle": "familiar-to-extreme",
+      "depth": "accessible"
+    }
+  ]
 }
