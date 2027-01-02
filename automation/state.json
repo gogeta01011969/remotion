@@ -3105,18 +3105,24 @@
         "url": "https://www.youtube.com/shorts/JC6rNt5m8JI",
         "uploadedAt": "2027-01-02T09:33:40.592Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2027-01-02-ba3c4b19720f",
       "topic": "Common fruits compared by diameter",
       "metric": "diameter",
       "scopeKey": "topic-ba3c4b19720f3856",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Viewers instantly recognize each fruit, and the visual side‑by‑side size comparison reveals surprising size gaps—like how a watermelon dwarfs a typical orange—making the short both educational and eye‑catching.",
       "family": "worlds",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2027-01-02T18:41:01.948Z",
+      "updatedAt": "2027-01-02T18:41:01.948Z"
     }
-  ]
+  ],
+  "queue": []
 }
