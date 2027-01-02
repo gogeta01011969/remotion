@@ -3071,16 +3071,37 @@
       "metric": "mass",
       "scopeKey": "topic-99247db84390a586",
       "entityKeys": [],
-      "actualEntityKeys": [],
+      "actualEntityKeys": [
+        "Toaster",
+        "Coffee maker",
+        "Blender",
+        "Vacuum cleaner",
+        "Microwave oven",
+        "Dishwasher",
+        "Washing machine",
+        "Refrigerator"
+      ],
       "whyInteresting": "Most people have lifted a toaster, a microwave, or a washing machine at some point. Displaying their actual weights side‑by‑side makes the hidden heft of common gadgets tangible and prompts relatable comments about moving day.",
       "family": "mass-comparisons",
       "angle": "familiar-to-extreme",
       "depth": "accessible",
       "selectionMode": "automatic",
-      "status": "reserved",
-      "attempts": 0,
+      "status": "complete",
+      "attempts": 1,
       "createdAt": "2027-01-02T09:30:57.865Z",
-      "updatedAt": "2027-01-02T09:30:57.865Z"
+      "updatedAt": "2027-01-02T09:33:35.423Z",
+      "videoSha256": "75e58a9af7fcf128b774b69247610326829c309e70d86f131420037950697d02",
+      "artifactName": "short-short-2027-01-02-99247db84390",
+      "artifactId": "18458141656",
+      "youtube": {
+        "status": "uploading",
+        "intentId": "da923703-b2c8-4396-9e57-94de71df4751",
+        "channelId": "UC6syYZxbMxbhOSmjj8AXJuA",
+        "videoSha256": "75e58a9af7fcf128b774b69247610326829c309e70d86f131420037950697d02",
+        "metadataSha256": "fbe9ce749e0563014e97b0bda3dfcd267aaff5afd57fa667a82654c1ec4457b1",
+        "requestedAt": "2027-01-02T09:33:36.188Z",
+        "privacy": "public"
+      }
     }
   ],
   "queue": [
