@@ -3064,19 +3064,26 @@
         "url": "https://www.youtube.com/shorts/jSIXjMEjI0g",
         "uploadedAt": "2027-01-01T13:55:59.888Z"
       }
-    }
-  ],
-  "queue": [
+    },
     {
+      "id": "short-2027-01-02-99247db84390",
       "topic": "Everyday household appliances compared by mass",
       "metric": "mass",
       "scopeKey": "topic-99247db84390a586",
       "entityKeys": [],
+      "actualEntityKeys": [],
       "whyInteresting": "Most people have lifted a toaster, a microwave, or a washing machine at some point. Displaying their actual weights side‑by‑side makes the hidden heft of common gadgets tangible and prompts relatable comments about moving day.",
       "family": "mass-comparisons",
       "angle": "familiar-to-extreme",
-      "depth": "accessible"
-    },
+      "depth": "accessible",
+      "selectionMode": "automatic",
+      "status": "reserved",
+      "attempts": 0,
+      "createdAt": "2027-01-02T09:30:57.865Z",
+      "updatedAt": "2027-01-02T09:30:57.865Z"
+    }
+  ],
+  "queue": [
     {
       "topic": "Common fruits compared by diameter",
       "metric": "diameter",
